@@ -1,4 +1,3 @@
-// src/components/MarqueePromo.jsx
 import React, { useState, useEffect } from 'react';
 import { FiGift, FiTruck, FiPercent, FiStar, FiShield, FiClock, FiZap } from 'react-icons/fi';
 
@@ -50,7 +49,6 @@ export default function MarqueePromo() {
         </div>
       </div>
 
-      {/* Progress Bar */}
       <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-white/20">
         <div className="h-full bg-gradient-to-r from-[#FFD700] to-emerald-500 animate-progress-bar"></div>
       </div>

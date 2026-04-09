@@ -1,4 +1,3 @@
-// src/components/Navbar.jsx
 import { useState, useEffect, useRef, useContext } from 'react';
 import { useNavigate, Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -20,7 +19,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
   const [searchTerm, setSearchTerm] = useState('');
   const [searchResults, setSearchResults] = useState([]);
   const [showSearchDropdown, setShowSearchDropdown] = useState(false);
-  const [showHotDeals, setShowHotDeals] = useState(true);
   const langDropdownRef = useRef(null);
   const searchRef = useRef(null);
 
@@ -47,7 +45,7 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
 
   useEffect(() => {
     if (searchTerm.length > 1) {
-      const results = products.filter(p => 
+      const results = products.filter(p =>
         p.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
         p.category?.toLowerCase().includes(searchTerm.toLowerCase()) ||
         p.author?.toLowerCase().includes(searchTerm.toLowerCase())
@@ -67,7 +65,7 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
 
   const handleSearchSelect = (product) => {
     addToRecentlyViewed(product);
-    navigate(`/manga/${product.id}`);
+    navigate(`/maxsulot/${product.id}`);
     setSearchTerm('');
     setShowSearchDropdown(false);
   };
@@ -108,40 +106,22 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
   };
 
   return (
-    <>
-      {/* Hot Deals Banner */}
-      {showHotDeals && (
-        <div className="fixed top-0 left-0 right-0 z-[60] bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 py-2 text-center text-sm font-medium animate-pulse">
-          <div className="flex items-center justify-center gap-4">
-            <FiGift className="text-xl" />
-            <span>🔥 HOT DEALS! 50% gacha chegirma - 3 kun qoldi!</span>
-            <button 
-              onClick={() => setShowHotDeals(false)}
-              className="ml-2 text-gray-900 hover:text-white transition"
-            >
-              ✕
-            </button>
-          </div>
-        </div>
-      )}
-
-      <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled
-          ? 'bg-black/80 backdrop-blur-xl shadow-2xl py-2 border-b border-white/10'
-          : 'bg-transparent py-4'
-      } ${showHotDeals ? 'mt-8' : ''}`}>
+    <div className={`${location.pathname == '/admin' ? 'hidden' : ''}`}>
+      <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${isScrolled
+        ? 'bg-black/80 backdrop-blur-xl shadow-2xl py-2 border-b border-white/10'
+        : 'bg-transparent py-4'
+        } `}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
-            {/* Logo */}
             <div
               onClick={() => navigate('/')}
               className="flex items-center gap-3 cursor-pointer group"
             >
               <div className="relative">
                 <div className="relative w-12 h-12 rounded-xl bg-gradient-to-r from-[#FFD700] to-[#FDB931] flex items-center justify-center shadow-lg shadow-[#FFD700]/20 animate-glow-pulse">
-                  <img 
-                    src="https://e7.pngegg.com/pngimages/779/61/png-clipart-logo-idea-cute-eagle-leaf-logo-thumbnail.png" 
-                    alt="Logo" 
+                  <img
+                    src="https://e7.pngegg.com/pngimages/779/61/png-clipart-logo-idea-cute-eagle-leaf-logo-thumbnail.png"
+                    alt="Logo"
                     className="w-10 h-10 object-contain"
                   />
                 </div>
@@ -151,7 +131,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
               </span>
             </div>
 
-            {/* Desktop Navigation */}
             <div className="hidden lg:flex items-center gap-1">
               {navLinks.map((link, i) => (
                 <button
@@ -165,10 +144,7 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
               ))}
             </div>
 
-            {/* Right Side Icons */}
             <div className="flex items-center gap-3">
-
-              {/* Language Dropdown */}
               <div className="relative" ref={langDropdownRef}>
                 <button
                   onClick={() => setLangDropdownOpen(!langDropdownOpen)}
@@ -200,7 +176,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
                 )}
               </div>
 
-              {/* Search with Dropdown */}
               <div className="relative" ref={searchRef}>
                 <div className="relative hidden md:block">
                   <FiSearch className="absolute left-3 top-1/2 transform -translate-y-1/2 text-white/50" />
@@ -232,7 +207,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
                 )}
               </div>
 
-              {/* Liked */}
               <Link
                 to="/liked"
                 className="relative p-2.5 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white hover:border-[#FFD700] transition"
@@ -240,7 +214,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
                 <FiHeart />
               </Link>
 
-              {/* Cart */}
               <button
                 onClick={() => setSavatOchiq(true)}
                 className="relative p-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-600 text-white hover:from-emerald-600 hover:to-emerald-700 transition shadow-glow-green"
@@ -253,7 +226,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
                 )}
               </button>
 
-              {/* User Menu */}
               <div className="relative">
                 {user ? (
                   <div className="flex items-center gap-2">
@@ -313,7 +285,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
                 )}
               </div>
 
-              {/* Mobile Menu Button */}
               <button
                 className="lg:hidden p-2.5 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white hover:border-[#FFD700] transition"
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -324,7 +295,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
           </div>
         </div>
 
-        {/* Mobile Menu */}
         {isMenuOpen && (
           <div className="lg:hidden bg-black/90 backdrop-blur-xl border-t border-white/10 mt-2 shadow-2xl">
             <div className="p-4 space-y-2">
@@ -342,6 +312,6 @@ export default function Navbar({ cartCount, setSavatOchiq, user, signOut }) {
           </div>
         )}
       </nav>
-    </>
+    </div>
   );
 }

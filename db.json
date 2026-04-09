@@ -1,0 +1,3066 @@
+{
+  "shirtproduct": [
+    {
+      "id": "8",
+      "title": "Dior J'adore",
+      "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+      "category": "fragrances",
+      "price": 89.99,
+      "discountPercentage": 14.72,
+      "rating": 3.8,
+      "stock": 98,
+      "tags": [
+        "fragrances",
+        "perfumes"
+      ],
+      "brand": "Dior",
+      "weight": 4,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Bailey",
+          "reviewerEmail": "nicholas.bailey@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Penelope Harper",
+          "reviewerEmail": "penelope.harper@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Emma Miller",
+          "reviewerEmail": "emma.miller@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp"
+    },
+    {
+      "id": "9",
+      "title": "Dolce Shine Eau de",
+      "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+      "category": "fragrances",
+      "price": 69.99,
+      "discountPercentage": 0.62,
+      "rating": 3.96,
+      "stock": 4,
+      "tags": [
+        "fragrances",
+        "perfumes"
+      ],
+      "brand": "Dolce & Gabbana",
+      "weight": 6,
+      "availabilityStatus": "Low Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mateo Bennett",
+          "reviewerEmail": "mateo.bennett@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nolan Gonzalez",
+          "reviewerEmail": "nolan.gonzalez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aurora Lawson",
+          "reviewerEmail": "aurora.lawson@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp"
+    },
+    {
+      "id": "10",
+      "title": "Gucci Bloom Eau de",
+      "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+      "category": "fragrances",
+      "price": 79.99,
+      "discountPercentage": 14.39,
+      "rating": 2.74,
+      "stock": 91,
+      "tags": [
+        "fragrances",
+        "perfumes"
+      ],
+      "brand": "Gucci",
+      "weight": 7,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Cameron Perez",
+          "reviewerEmail": "cameron.perez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Daniel Cook",
+          "reviewerEmail": "daniel.cook@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Addison Wright",
+          "reviewerEmail": "addison.wright@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp"
+    },
+    {
+      "id": "11",
+      "title": "Annibale Colombo Bed",
+      "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+      "category": "furniture",
+      "price": 1899.99,
+      "discountPercentage": 8.57,
+      "rating": 4.77,
+      "stock": 88,
+      "tags": [
+        "furniture",
+        "beds"
+      ],
+      "brand": "Annibale Colombo",
+      "weight": 10,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Christopher West",
+          "reviewerEmail": "christopher.west@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Vivian Carter",
+          "reviewerEmail": "vivian.carter@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mason Wright",
+          "reviewerEmail": "mason.wright@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+    },
+    {
+      "id": "12",
+      "title": "Annibale Colombo Sofa",
+      "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+      "category": "furniture",
+      "price": 2499.99,
+      "discountPercentage": 14.4,
+      "rating": 3.92,
+      "stock": 60,
+      "tags": [
+        "furniture",
+        "sofas"
+      ],
+      "brand": "Annibale Colombo",
+      "weight": 6,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Christian Perez",
+          "reviewerEmail": "christian.perez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lillian Bishop",
+          "reviewerEmail": "lillian.bishop@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lillian Simmons",
+          "reviewerEmail": "lillian.simmons@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp"
+    },
+    {
+      "id": "13",
+      "title": "Bedside Table African Cherry",
+      "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+      "category": "furniture",
+      "price": 299.99,
+      "discountPercentage": 19.09,
+      "rating": 2.87,
+      "stock": 64,
+      "tags": [
+        "furniture",
+        "bedside tables"
+      ],
+      "brand": "Furniture Co.",
+      "weight": 2,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aaliyah Hanson",
+          "reviewerEmail": "aaliyah.hanson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Liam Smith",
+          "reviewerEmail": "liam.smith@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Barnes",
+          "reviewerEmail": "avery.barnes@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp"
+    },
+    {
+      "id": "14",
+      "title": "Knoll Saarinen Executive Conference Chair",
+      "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+      "category": "furniture",
+      "price": 499.99,
+      "discountPercentage": 2.01,
+      "rating": 4.88,
+      "stock": 26,
+      "tags": [
+        "furniture",
+        "office chairs"
+      ],
+      "brand": "Knoll",
+      "weight": 10,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Waste of money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ella Cook",
+          "reviewerEmail": "ella.cook@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Clara Berry",
+          "reviewerEmail": "clara.berry@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Elena Long",
+          "reviewerEmail": "elena.long@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp"
+    },
+    {
+      "id": "15",
+      "title": "Wooden Bathroom Sink With Mirror",
+      "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+      "category": "furniture",
+      "price": 799.99,
+      "discountPercentage": 8.8,
+      "rating": 3.59,
+      "stock": 7,
+      "tags": [
+        "furniture",
+        "bathroom"
+      ],
+      "brand": "Bath Trends",
+      "weight": 10,
+      "availabilityStatus": "Low Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Logan Torres",
+          "reviewerEmail": "logan.torres@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aria Parker",
+          "reviewerEmail": "aria.parker@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Dylan Wells",
+          "reviewerEmail": "dylan.wells@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp"
+    },
+    {
+      "id": "16",
+      "title": "Apple",
+      "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+      "category": "groceries",
+      "price": 1.99,
+      "discountPercentage": 12.62,
+      "rating": 4.19,
+      "stock": 8,
+      "tags": [
+        "fruits"
+      ],
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sophia Brown",
+          "reviewerEmail": "sophia.brown@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Scarlett Bowman",
+          "reviewerEmail": "scarlett.bowman@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "William Gonzalez",
+          "reviewerEmail": "william.gonzalez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp"
+    },
+    {
+      "id": "17",
+      "title": "Beef Steak",
+      "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+      "category": "groceries",
+      "price": 12.99,
+      "discountPercentage": 9.61,
+      "rating": 4.47,
+      "stock": 86,
+      "tags": [
+        "meat"
+      ],
+      "weight": 10,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Tyler",
+          "reviewerEmail": "eleanor.tyler@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Alexander Jones",
+          "reviewerEmail": "alexander.jones@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Natalie Harris",
+          "reviewerEmail": "natalie.harris@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp"
+    },
+    {
+      "id": "18",
+      "title": "Cat Food",
+      "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+      "category": "groceries",
+      "price": 8.99,
+      "discountPercentage": 9.58,
+      "rating": 3.13,
+      "stock": 46,
+      "tags": [
+        "pet supplies",
+        "cat food"
+      ],
+      "weight": 10,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Noah Lewis",
+          "reviewerEmail": "noah.lewis@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ruby Andrews",
+          "reviewerEmail": "ruby.andrews@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ethan Thompson",
+          "reviewerEmail": "ethan.thompson@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp"
+    },
+    {
+      "id": "19",
+      "title": "Chicken Meat",
+      "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+      "category": "groceries",
+      "price": 9.99,
+      "discountPercentage": 13.7,
+      "rating": 3.19,
+      "stock": 97,
+      "tags": [
+        "meat"
+      ],
+      "weight": 1,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mateo Bennett",
+          "reviewerEmail": "mateo.bennett@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jackson Evans",
+          "reviewerEmail": "jackson.evans@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Not worth the price!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sadie Morales",
+          "reviewerEmail": "sadie.morales@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp"
+    },
+    {
+      "id": "20",
+      "title": "Cooking Oil",
+      "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+      "category": "groceries",
+      "price": 4.99,
+      "discountPercentage": 9.33,
+      "rating": 4.8,
+      "stock": 10,
+      "tags": [
+        "cooking essentials"
+      ],
+      "weight": 5,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Victoria McDonald",
+          "reviewerEmail": "victoria.mcdonald@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Hazel Evans",
+          "reviewerEmail": "hazel.evans@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Zoe Bennett",
+          "reviewerEmail": "zoe.bennett@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp"
+    },
+    {
+      "id": "21",
+      "title": "Cucumber",
+      "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+      "category": "groceries",
+      "price": 1.49,
+      "discountPercentage": 0.16,
+      "rating": 4.07,
+      "stock": 84,
+      "tags": [
+        "vegetables"
+      ],
+      "weight": 4,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lincoln Kelly",
+          "reviewerEmail": "lincoln.kelly@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Savannah Gomez",
+          "reviewerEmail": "savannah.gomez@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "James Davis",
+          "reviewerEmail": "james.davis@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp"
+    },
+    {
+      "id": "22",
+      "title": "Dog Food",
+      "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+      "category": "groceries",
+      "price": 10.99,
+      "discountPercentage": 10.27,
+      "rating": 4.55,
+      "stock": 71,
+      "tags": [
+        "pet supplies",
+        "dog food"
+      ],
+      "weight": 10,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Edwards",
+          "reviewerEmail": "nicholas.edwards@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Zachary Lee",
+          "reviewerEmail": "zachary.lee@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nova Cooper",
+          "reviewerEmail": "nova.cooper@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp"
+    },
+    {
+      "id": "23",
+      "title": "Eggs",
+      "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+      "category": "groceries",
+      "price": 2.99,
+      "discountPercentage": 11.05,
+      "rating": 2.53,
+      "stock": 9,
+      "tags": [
+        "dairy"
+      ],
+      "weight": 2,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Disappointing product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Penelope King",
+          "reviewerEmail": "penelope.king@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Tyler",
+          "reviewerEmail": "eleanor.tyler@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Foster",
+          "reviewerEmail": "benjamin.foster@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp"
+    },
+    {
+      "id": "24",
+      "title": "Fish Steak",
+      "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+      "category": "groceries",
+      "price": 14.99,
+      "discountPercentage": 4.23,
+      "rating": 3.78,
+      "stock": 74,
+      "tags": [
+        "seafood"
+      ],
+      "weight": 6,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Caleb Perkins",
+          "reviewerEmail": "caleb.perkins@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Isabella Jackson",
+          "reviewerEmail": "isabella.jackson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nathan Dixon",
+          "reviewerEmail": "nathan.dixon@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp"
+    },
+    {
+      "id": "25",
+      "title": "Green Bell Pepper",
+      "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+      "category": "groceries",
+      "price": 1.29,
+      "discountPercentage": 0.16,
+      "rating": 3.25,
+      "stock": 33,
+      "tags": [
+        "vegetables"
+      ],
+      "weight": 2,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Carter",
+          "reviewerEmail": "avery.carter@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Henry Hill",
+          "reviewerEmail": "henry.hill@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Addison Wright",
+          "reviewerEmail": "addison.wright@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp"
+    },
+    {
+      "id": "26",
+      "title": "Green Chili Pepper",
+      "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+      "category": "groceries",
+      "price": 0.99,
+      "discountPercentage": 1,
+      "rating": 3.66,
+      "stock": 3,
+      "tags": [
+        "vegetables"
+      ],
+      "weight": 7,
+      "availabilityStatus": "Low Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Luna Russell",
+          "reviewerEmail": "luna.russell@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Waste of money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Noah Lewis",
+          "reviewerEmail": "noah.lewis@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Clara Berry",
+          "reviewerEmail": "clara.berry@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp"
+    },
+    {
+      "id": "27",
+      "title": "Honey Jar",
+      "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+      "category": "groceries",
+      "price": 6.99,
+      "discountPercentage": 14.4,
+      "rating": 3.97,
+      "stock": 34,
+      "tags": [
+        "condiments"
+      ],
+      "weight": 2,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Autumn Gomez",
+          "reviewerEmail": "autumn.gomez@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Wilson",
+          "reviewerEmail": "benjamin.wilson@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Edwards",
+          "reviewerEmail": "nicholas.edwards@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp"
+    },
+    {
+      "id": "28",
+      "title": "Ice Cream",
+      "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+      "category": "groceries",
+      "price": 5.49,
+      "discountPercentage": 8.69,
+      "rating": 3.39,
+      "stock": 27,
+      "tags": [
+        "desserts"
+      ],
+      "weight": 1,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Elijah Cruz",
+          "reviewerEmail": "elijah.cruz@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jace Smith",
+          "reviewerEmail": "jace.smith@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sadie Morales",
+          "reviewerEmail": "sadie.morales@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp"
+    },
+    {
+      "id": "29",
+      "title": "Juice",
+      "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+      "category": "groceries",
+      "price": 3.99,
+      "discountPercentage": 12.06,
+      "rating": 3.94,
+      "stock": 50,
+      "tags": [
+        "beverages"
+      ],
+      "weight": 1,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nolan Gonzalez",
+          "reviewerEmail": "nolan.gonzalez@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Bella Grant",
+          "reviewerEmail": "bella.grant@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aria Flores",
+          "reviewerEmail": "aria.flores@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp"
+    },
+    {
+      "id": "30",
+      "title": "Kiwi",
+      "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+      "category": "groceries",
+      "price": 2.49,
+      "discountPercentage": 15.22,
+      "rating": 4.93,
+      "stock": 99,
+      "tags": [
+        "fruits"
+      ],
+      "weight": 5,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Emily Brown",
+          "reviewerEmail": "emily.brown@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jackson Morales",
+          "reviewerEmail": "jackson.morales@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nora Russell",
+          "reviewerEmail": "nora.russell@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp"
+    },
+    {
+      "id": "31",
+      "title": "Lemon",
+      "description": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
+      "category": "groceries",
+      "price": 0.79,
+      "discountPercentage": 9.7,
+      "rating": 3.53,
+      "stock": 31,
+      "tags": [
+        "fruits"
+      ],
+      "weight": 3,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Logan Lawson",
+          "reviewerEmail": "logan.lawson@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Perez",
+          "reviewerEmail": "avery.perez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Foster",
+          "reviewerEmail": "benjamin.foster@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/lemon/1.webp"
+    },
+    {
+      "id": "32",
+      "title": "Milk",
+      "description": "Fresh and nutritious milk, a staple for various recipes and daily consumption.",
+      "category": "groceries",
+      "price": 3.49,
+      "discountPercentage": 13.74,
+      "rating": 2.61,
+      "stock": 27,
+      "tags": [
+        "dairy"
+      ],
+      "weight": 5,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Bailey",
+          "reviewerEmail": "nicholas.bailey@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Harper Turner",
+          "reviewerEmail": "harper.turner@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Autumn Gomez",
+          "reviewerEmail": "autumn.gomez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/milk/1.webp"
+    },
+    {
+      "id": "33",
+      "title": "Mulberry",
+      "description": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
+      "category": "groceries",
+      "price": 4.99,
+      "discountPercentage": 12.87,
+      "rating": 4.95,
+      "stock": 99,
+      "tags": [
+        "fruits"
+      ],
+      "weight": 5,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Barnes",
+          "reviewerEmail": "avery.barnes@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Not worth the price!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sadie Morales",
+          "reviewerEmail": "sadie.morales@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Oscar Powers",
+          "reviewerEmail": "oscar.powers@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/mulberry/1.webp"
+    },
+    {
+      "id": "34",
+      "title": "Nescafe Coffee",
+      "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+      "category": "groceries",
+      "price": 7.99,
+      "discountPercentage": 1.59,
+      "rating": 4.82,
+      "stock": 57,
+      "tags": [
+        "beverages",
+        "coffee"
+      ],
+      "weight": 6,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Gabriel Adams",
+          "reviewerEmail": "gabriel.adams@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ella Cook",
+          "reviewerEmail": "ella.cook@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Logan Torres",
+          "reviewerEmail": "logan.torres@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp"
+    },
+    {
+      "id": "35",
+      "title": "Potatoes",
+      "description": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
+      "category": "groceries",
+      "price": 2.29,
+      "discountPercentage": 5.38,
+      "rating": 4.81,
+      "stock": 13,
+      "tags": [
+        "vegetables"
+      ],
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Collins",
+          "reviewerEmail": "eleanor.collins@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lily Torres",
+          "reviewerEmail": "lily.torres@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ariana Ross",
+          "reviewerEmail": "ariana.ross@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp"
+    },
+    {
+      "id": "36",
+      "title": "Protein Powder",
+      "description": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
+      "category": "groceries",
+      "price": 19.99,
+      "discountPercentage": 7.59,
+      "rating": 4.18,
+      "stock": 80,
+      "tags": [
+        "health supplements"
+      ],
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aurora Rodriguez",
+          "reviewerEmail": "aurora.rodriguez@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Miles Stevenson",
+          "reviewerEmail": "miles.stevenson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Clara Berry",
+          "reviewerEmail": "clara.berry@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp"
+    },
+    {
+      "id": "37",
+      "title": "Red Onions",
+      "description": "Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.",
+      "category": "groceries",
+      "price": 1.99,
+      "discountPercentage": 9.9,
+      "rating": 4.2,
+      "stock": 82,
+      "tags": [
+        "vegetables"
+      ],
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Maya Reed",
+          "reviewerEmail": "maya.reed@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Evelyn Gonzalez",
+          "reviewerEmail": "evelyn.gonzalez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jackson Evans",
+          "reviewerEmail": "jackson.evans@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/red-onions/1.webp"
+    },
+    {
+      "id": "38",
+      "title": "Rice",
+      "description": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
+      "category": "groceries",
+      "price": 5.99,
+      "discountPercentage": 9.29,
+      "rating": 3.18,
+      "stock": 59,
+      "tags": [
+        "grains"
+      ],
+      "weight": 5,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sophia Brown",
+          "reviewerEmail": "sophia.brown@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Grace Perry",
+          "reviewerEmail": "grace.perry@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Cameron Burke",
+          "reviewerEmail": "cameron.burke@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp"
+    },
+    {
+      "id": "39",
+      "title": "Soft Drinks",
+      "description": "Assorted soft drinks in various flavors, perfect for refreshing beverages.",
+      "category": "groceries",
+      "price": 1.99,
+      "discountPercentage": 17.48,
+      "rating": 4.75,
+      "stock": 53,
+      "tags": [
+        "beverages"
+      ],
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Zachary Lee",
+          "reviewerEmail": "zachary.lee@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Oscar Powers",
+          "reviewerEmail": "oscar.powers@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Hannah Robinson",
+          "reviewerEmail": "hannah.robinson@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp"
+    },
+    {
+      "id": "40",
+      "title": "Strawberry",
+      "description": "Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.",
+      "category": "groceries",
+      "price": 3.99,
+      "discountPercentage": 1.12,
+      "rating": 3.08,
+      "stock": 46,
+      "tags": [
+        "fruits"
+      ],
+      "weight": 1,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Amelia Perez",
+          "reviewerEmail": "amelia.perez@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Olivia Wilson",
+          "reviewerEmail": "olivia.wilson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Hunter Gordon",
+          "reviewerEmail": "hunter.gordon@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp"
+    },
+    {
+      "id": "41",
+      "title": "Tissue Paper Box",
+      "description": "Convenient tissue paper box for everyday use, providing soft and absorbent tissues.",
+      "category": "groceries",
+      "price": 2.49,
+      "discountPercentage": 13.28,
+      "rating": 2.69,
+      "stock": 86,
+      "tags": [
+        "household essentials"
+      ],
+      "weight": 1,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Not as described!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ariana Ross",
+          "reviewerEmail": "ariana.ross@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Carter Baker",
+          "reviewerEmail": "carter.baker@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Penelope Harper",
+          "reviewerEmail": "penelope.harper@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp"
+    },
+    {
+      "id": "42",
+      "title": "Water",
+      "description": "Pure and refreshing bottled water, essential for staying hydrated throughout the day.",
+      "category": "groceries",
+      "price": 0.99,
+      "discountPercentage": 14.92,
+      "rating": 4.96,
+      "stock": 53,
+      "tags": [
+        "beverages"
+      ],
+      "weight": 4,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jonathan Pierce",
+          "reviewerEmail": "jonathan.pierce@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Grayson Coleman",
+          "reviewerEmail": "grayson.coleman@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Not as described!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ethan Fletcher",
+          "reviewerEmail": "ethan.fletcher@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/groceries/water/1.webp"
+    },
+    {
+      "id": "43",
+      "title": "Decoration Swing",
+      "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+      "category": "home-decoration",
+      "price": 59.99,
+      "discountPercentage": 10.41,
+      "rating": 3.16,
+      "stock": 47,
+      "tags": [
+        "home decor",
+        "swing"
+      ],
+      "sku": "HOM-BRD-DEC-043",
+      "weight": 4,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Daniel Cook",
+          "reviewerEmail": "daniel.cook@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Hunter Gordon",
+          "reviewerEmail": "hunter.gordon@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Stella Morris",
+          "reviewerEmail": "stella.morris@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp"
+    },
+    {
+      "id": "44",
+      "title": "Family Tree Photo Frame",
+      "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+      "category": "home-decoration",
+      "price": 29.99,
+      "discountPercentage": 14.87,
+      "rating": 4.53,
+      "stock": 77,
+      "tags": [
+        "home decor",
+        "photo frame"
+      ],
+      "sku": "HOM-BRD-FAM-044",
+      "weight": 1,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Oscar Powers",
+          "reviewerEmail": "oscar.powers@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Austin Hudson",
+          "reviewerEmail": "austin.hudson@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Luke Cooper",
+          "reviewerEmail": "luke.cooper@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp"
+    },
+    {
+      "id": "45",
+      "title": "House Showpiece Plant",
+      "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+      "category": "home-decoration",
+      "price": 39.99,
+      "discountPercentage": 7.46,
+      "rating": 4.67,
+      "stock": 28,
+      "tags": [
+        "home decor",
+        "artificial plants"
+      ],
+      "sku": "HOM-BRD-HOU-045",
+      "weight": 8,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Natalie Harris",
+          "reviewerEmail": "natalie.harris@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Max Russell",
+          "reviewerEmail": "max.russell@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nolan Gonzalez",
+          "reviewerEmail": "nolan.gonzalez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp"
+    },
+    {
+      "id": "46",
+      "title": "Plant Pot",
+      "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+      "category": "home-decoration",
+      "price": 14.99,
+      "discountPercentage": 6.84,
+      "rating": 3.01,
+      "stock": 59,
+      "tags": [
+        "home decor",
+        "plant accessories"
+      ],
+      "sku": "HOM-BRD-PLA-046",
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Vivian Carter",
+          "reviewerEmail": "vivian.carter@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ella Adams",
+          "reviewerEmail": "ella.adams@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Liam Smith",
+          "reviewerEmail": "liam.smith@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp"
+    },
+    {
+      "id": "47",
+      "title": "Table Lamp",
+      "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+      "category": "home-decoration",
+      "price": 49.99,
+      "discountPercentage": 7.09,
+      "rating": 3.55,
+      "stock": 9,
+      "tags": [
+        "home decor",
+        "lighting"
+      ],
+      "sku": "HOM-BRD-TAB-047",
+      "weight": 4,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Foster",
+          "reviewerEmail": "benjamin.foster@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sophia Jones",
+          "reviewerEmail": "sophia.jones@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Natalie Harris",
+          "reviewerEmail": "natalie.harris@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp"
+    },
+    {
+      "id": "48",
+      "title": "Bamboo Spatula",
+      "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+      "category": "kitchen-accessories",
+      "price": 7.99,
+      "discountPercentage": 2.84,
+      "rating": 3.27,
+      "stock": 37,
+      "tags": [
+        "kitchen tools",
+        "utensils"
+      ],
+      "sku": "KIT-BRD-BAM-048",
+      "weight": 3,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lucas Ramirez",
+          "reviewerEmail": "lucas.ramirez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Caleb Perkins",
+          "reviewerEmail": "caleb.perkins@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nolan Gonzalez",
+          "reviewerEmail": "nolan.gonzalez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+    },
+    {
+      "id": "49",
+      "title": "Black Aluminium Cup",
+      "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+      "category": "kitchen-accessories",
+      "price": 5.99,
+      "discountPercentage": 15.65,
+      "rating": 4.46,
+      "stock": 75,
+      "tags": [
+        "drinkware",
+        "cups"
+      ],
+      "sku": "KIT-BRD-BLA-049",
+      "weight": 7,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Alexander Hernandez",
+          "reviewerEmail": "alexander.hernandez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aurora Rodriguez",
+          "reviewerEmail": "aurora.rodriguez@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Not worth the price!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Foster",
+          "reviewerEmail": "benjamin.foster@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp"
+    },
+    {
+      "id": "50",
+      "title": "Black Whisk",
+      "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+      "category": "kitchen-accessories",
+      "price": 9.99,
+      "discountPercentage": 10.24,
+      "rating": 3.9,
+      "stock": 73,
+      "tags": [
+        "kitchen tools",
+        "utensils"
+      ],
+      "sku": "KIT-BRD-BLA-050",
+      "weight": 1,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Not worth the price!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Cameron Perez",
+          "reviewerEmail": "cameron.perez@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Waste of money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Foster",
+          "reviewerEmail": "benjamin.foster@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Paisley Bell",
+          "reviewerEmail": "paisley.bell@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp"
+    },
+    {
+      "id": "51",
+      "title": "Boxed Blender",
+      "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+      "category": "kitchen-accessories",
+      "price": 39.99,
+      "discountPercentage": 7.26,
+      "rating": 4.56,
+      "stock": 9,
+      "tags": [
+        "kitchen appliances",
+        "blenders"
+      ],
+      "sku": "KIT-BRD-BOX-051",
+      "weight": 1,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ella Adams",
+          "reviewerEmail": "ella.adams@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ruby Andrews",
+          "reviewerEmail": "ruby.andrews@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aurora Lawson",
+          "reviewerEmail": "aurora.lawson@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp"
+    },
+    {
+      "id": "52",
+      "title": "Carbon Steel Wok",
+      "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+      "category": "kitchen-accessories",
+      "price": 29.99,
+      "discountPercentage": 6.53,
+      "rating": 4.05,
+      "stock": 40,
+      "tags": [
+        "cookware",
+        "woks"
+      ],
+      "sku": "KIT-BRD-CAR-052",
+      "weight": 2,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nolan Bryant",
+          "reviewerEmail": "nolan.bryant@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Luna Perez",
+          "reviewerEmail": "luna.perez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Noah Lewis",
+          "reviewerEmail": "noah.lewis@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp"
+    },
+    {
+      "id": "53",
+      "title": "Chopping Board",
+      "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
+      "category": "kitchen-accessories",
+      "price": 12.99,
+      "discountPercentage": 8.03,
+      "rating": 3.7,
+      "stock": 14,
+      "tags": [
+        "kitchen tools",
+        "cutting boards"
+      ],
+      "sku": "KIT-BRD-CHO-053",
+      "weight": 2,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Xavier Wright",
+          "reviewerEmail": "xavier.wright@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great value for money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Henry Turner",
+          "reviewerEmail": "henry.turner@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Evelyn Walker",
+          "reviewerEmail": "evelyn.walker@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp"
+    },
+    {
+      "id": "54",
+      "title": "Citrus Squeezer Yellow",
+      "description": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.",
+      "category": "kitchen-accessories",
+      "price": 8.99,
+      "discountPercentage": 12.1,
+      "rating": 4.63,
+      "stock": 22,
+      "tags": [
+        "kitchen tools",
+        "juicers"
+      ],
+      "sku": "KIT-BRD-CIT-054",
+      "weight": 2,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lucas Ramirez",
+          "reviewerEmail": "lucas.ramirez@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Collins",
+          "reviewerEmail": "eleanor.collins@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mila Hernandez",
+          "reviewerEmail": "mila.hernandez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp"
+    },
+    {
+      "id": "55",
+      "title": "Egg Slicer",
+      "description": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and other dishes where sliced eggs are desired.",
+      "category": "kitchen-accessories",
+      "price": 6.99,
+      "discountPercentage": 14.76,
+      "rating": 3.09,
+      "stock": 40,
+      "tags": [
+        "kitchen tools",
+        "slicers"
+      ],
+      "sku": "KIT-BRD-SLI-055",
+      "weight": 2,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Harper Garcia",
+          "reviewerEmail": "harper.garcia@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lily Torres",
+          "reviewerEmail": "lily.torres@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Not worth the price!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Tyler Davis",
+          "reviewerEmail": "tyler.davis@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp"
+    },
+    {
+      "id": "56",
+      "title": "Electric Stove",
+      "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
+      "category": "kitchen-accessories",
+      "price": 49.99,
+      "discountPercentage": 14.04,
+      "rating": 4.11,
+      "stock": 21,
+      "tags": [
+        "kitchen appliances",
+        "cooktops"
+      ],
+      "sku": "KIT-BRD-ELE-056",
+      "weight": 5,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ava Harris",
+          "reviewerEmail": "ava.harris@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Liam Smith",
+          "reviewerEmail": "liam.smith@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Christian Perez",
+          "reviewerEmail": "christian.perez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp"
+    },
+    {
+      "id": "57",
+      "title": "Fine Mesh Strainer",
+      "description": "The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh ensures efficient filtering for smooth cooking and baking.",
+      "category": "kitchen-accessories",
+      "price": 9.99,
+      "discountPercentage": 3.5,
+      "rating": 3.04,
+      "stock": 85,
+      "tags": [
+        "kitchen tools",
+        "strainers"
+      ],
+      "sku": "KIT-BRD-FIN-057",
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Isabella Anderson",
+          "reviewerEmail": "isabella.anderson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aaliyah Hanson",
+          "reviewerEmail": "aaliyah.hanson@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Layla Sullivan",
+          "reviewerEmail": "layla.sullivan@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp"
+    },
+    {
+      "id": "58",
+      "title": "Fork",
+      "description": "The Fork is a classic utensil for various dining and serving purposes. Its durable and ergonomic design makes it a reliable choice for everyday use.",
+      "category": "kitchen-accessories",
+      "price": 3.99,
+      "discountPercentage": 8.07,
+      "rating": 3.11,
+      "stock": 7,
+      "tags": [
+        "kitchen tools",
+        "utensils"
+      ],
+      "sku": "KIT-BRD-FOR-058",
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Elena Baker",
+          "reviewerEmail": "elena.baker@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Scott",
+          "reviewerEmail": "avery.scott@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mateo Perez",
+          "reviewerEmail": "mateo.perez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp"
+    },
+    {
+      "id": "59",
+      "title": "Glass",
+      "description": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design allows you to enjoy the colors and textures of your drinks.",
+      "category": "kitchen-accessories",
+      "price": 4.99,
+      "discountPercentage": 7.92,
+      "rating": 4.02,
+      "stock": 46,
+      "tags": [
+        "drinkware",
+        "glasses"
+      ],
+      "sku": "KIT-BRD-GLA-059",
+      "weight": 10,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jackson Evans",
+          "reviewerEmail": "jackson.evans@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Waste of money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Bailey",
+          "reviewerEmail": "nicholas.bailey@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nathan Reed",
+          "reviewerEmail": "nathan.reed@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp"
+    },
+    {
+      "id": "60",
+      "title": "Grater Black",
+      "description": "The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sharp blades make food preparation efficient and easy.",
+      "category": "kitchen-accessories",
+      "price": 10.99,
+      "discountPercentage": 3.56,
+      "rating": 3.21,
+      "stock": 84,
+      "tags": [
+        "kitchen tools",
+        "graters"
+      ],
+      "sku": "KIT-BRD-GRA-060",
+      "weight": 3,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ella Adams",
+          "reviewerEmail": "ella.adams@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Not as described!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eli Ward",
+          "reviewerEmail": "eli.ward@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "James Garcia",
+          "reviewerEmail": "james.garcia@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp"
+    },
+    {
+      "id": "61",
+      "title": "Hand Blender",
+      "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.",
+      "category": "kitchen-accessories",
+      "price": 34.99,
+      "discountPercentage": 17.02,
+      "rating": 3.86,
+      "stock": 84,
+      "tags": [
+        "kitchen appliances",
+        "blenders"
+      ],
+      "sku": "KIT-BRD-HAN-061",
+      "weight": 5,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Hazel Evans",
+          "reviewerEmail": "hazel.evans@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Hannah Howard",
+          "reviewerEmail": "hannah.howard@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Would not buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jonathan Pierce",
+          "reviewerEmail": "jonathan.pierce@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp"
+    },
+    {
+      "id": "62",
+      "title": "Ice Cube Tray",
+      "description": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your drinks cool and adding a fun element to your beverages.",
+      "category": "kitchen-accessories",
+      "price": 5.99,
+      "discountPercentage": 0.63,
+      "rating": 4.71,
+      "stock": 13,
+      "tags": [
+        "kitchen tools",
+        "ice cube trays"
+      ],
+      "sku": "KIT-BRD-CUB-062",
+      "weight": 3,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Isaac Lawrence",
+          "reviewerEmail": "isaac.lawrence@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Leo Rivera",
+          "reviewerEmail": "leo.rivera@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Henry Turner",
+          "reviewerEmail": "henry.turner@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp"
+    },
+    {
+      "id": "63",
+      "title": "Kitchen Sieve",
+      "description": "The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design ensures smooth results in your cooking and baking.",
+      "category": "kitchen-accessories",
+      "price": 7.99,
+      "discountPercentage": 18.91,
+      "rating": 3.09,
+      "stock": 68,
+      "tags": [
+        "kitchen tools",
+        "strainers"
+      ],
+      "sku": "KIT-BRD-KIT-063",
+      "weight": 5,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Stella Morris",
+          "reviewerEmail": "stella.morris@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Henry Adams",
+          "reviewerEmail": "henry.adams@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lillian Simmons",
+          "reviewerEmail": "lillian.simmons@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp"
+    },
+    {
+      "id": "64",
+      "title": "Knife",
+      "description": "The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle make it a reliable choice for food preparation.",
+      "category": "kitchen-accessories",
+      "price": 14.99,
+      "discountPercentage": 18.86,
+      "rating": 3.26,
+      "stock": 7,
+      "tags": [
+        "kitchen tools",
+        "cutlery"
+      ],
+      "sku": "KIT-BRD-KNI-064",
+      "weight": 3,
+      "availabilityStatus": "Low Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aaliyah Martinez",
+          "reviewerEmail": "aaliyah.martinez@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Addison Wright",
+          "reviewerEmail": "addison.wright@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mateo Nguyen",
+          "reviewerEmail": "mateo.nguyen@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp"
+    },
+    {
+      "id": "65",
+      "title": "Lunch Box",
+      "description": "The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.",
+      "category": "kitchen-accessories",
+      "price": 12.99,
+      "discountPercentage": 10.34,
+      "rating": 4.93,
+      "stock": 94,
+      "tags": [
+        "kitchen tools",
+        "storage"
+      ],
+      "sku": "KIT-BRD-LUN-065",
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very pleased!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jace Smith",
+          "reviewerEmail": "jace.smith@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Zoe Bennett",
+          "reviewerEmail": "zoe.bennett@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Michael Johnson",
+          "reviewerEmail": "michael.johnson@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp"
+    },
+    {
+      "id": "66",
+      "title": "Microwave Oven",
+      "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
+      "category": "kitchen-accessories",
+      "price": 89.99,
+      "discountPercentage": 12.13,
+      "rating": 4.82,
+      "stock": 59,
+      "tags": [
+        "kitchen appliances",
+        "microwaves"
+      ],
+      "sku": "KIT-BRD-MIC-066",
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nora Russell",
+          "reviewerEmail": "nora.russell@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Alice Smith",
+          "reviewerEmail": "alice.smith@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ethan Fletcher",
+          "reviewerEmail": "ethan.fletcher@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp"
+    },
+    {
+      "id": "67",
+      "title": "Mug Tree Stand",
+      "description": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.",
+      "category": "kitchen-accessories",
+      "price": 15.99,
+      "discountPercentage": 9.25,
+      "rating": 2.64,
+      "stock": 88,
+      "tags": [
+        "kitchen tools",
+        "organization"
+      ],
+      "sku": "KIT-BRD-TRE-067",
+      "weight": 3,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Bella Grant",
+          "reviewerEmail": "bella.grant@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Paisley Bell",
+          "reviewerEmail": "paisley.bell@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "David Martinez",
+          "reviewerEmail": "david.martinez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp"
+    },
+    {
+      "id": "68",
+      "title": "Pan",
+      "description": "The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes. Its non-stick coating ensures easy food release and cleanup.",
+      "category": "kitchen-accessories",
+      "price": 24.99,
+      "discountPercentage": 3,
+      "rating": 2.79,
+      "stock": 90,
+      "tags": [
+        "cookware",
+        "pans"
+      ],
+      "sku": "KIT-BRD-PRD-068",
+      "weight": 8,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Michael Johnson",
+          "reviewerEmail": "michael.johnson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Adrian Flores",
+          "reviewerEmail": "adrian.flores@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Not as described!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Bailey",
+          "reviewerEmail": "nicholas.bailey@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp"
+    },
+    {
+      "id": "69",
+      "title": "Plate",
+      "description": "The Plate is a classic and essential dishware item for serving meals. Its durable and stylish design makes it suitable for everyday use or special occasions.",
+      "category": "kitchen-accessories",
+      "price": 3.99,
+      "discountPercentage": 7.31,
+      "rating": 3.65,
+      "stock": 66,
+      "tags": [
+        "dinnerware",
+        "plates"
+      ],
+      "sku": "KIT-BRD-PLA-069",
+      "weight": 4,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Disappointing product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mia Miller",
+          "reviewerEmail": "mia.miller@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Henry Adams",
+          "reviewerEmail": "henry.adams@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nora Russell",
+          "reviewerEmail": "nora.russell@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp"
+    },
+    {
+      "id": "70",
+      "title": "Red Tongs",
+      "description": "The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color adds a pop of excitement to your kitchen utensils.",
+      "category": "kitchen-accessories",
+      "price": 6.99,
+      "discountPercentage": 14.52,
+      "rating": 4.42,
+      "stock": 82,
+      "tags": [
+        "kitchen tools",
+        "tongs"
+      ],
+      "sku": "KIT-BRD-TON-070",
+      "weight": 7,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Xavier Wright",
+          "reviewerEmail": "xavier.wright@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly recommended!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Stella Hughes",
+          "reviewerEmail": "stella.hughes@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jaxon Barnes",
+          "reviewerEmail": "jaxon.barnes@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp"
+    },
+    {
+      "id": "71",
+      "title": "Silver Pot With Glass Cap",
+      "description": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals. Its glass cap allows you to monitor cooking progress.",
+      "category": "kitchen-accessories",
+      "price": 39.99,
+      "discountPercentage": 5.7,
+      "rating": 3.22,
+      "stock": 40,
+      "tags": [
+        "cookware",
+        "pots"
+      ],
+      "sku": "KIT-BRD-SIL-071",
+      "weight": 7,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Julian Newton",
+          "reviewerEmail": "julian.newton@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Noah Lewis",
+          "reviewerEmail": "noah.lewis@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Disappointing product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Brayden Hill",
+          "reviewerEmail": "brayden.hill@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp"
+    },
+    {
+      "id": "72",
+      "title": "Slotted Turner",
+      "description": "The Slotted Turner is a kitchen utensil designed for flipping and turning food items. Its slotted design allows excess liquid to drain, making it ideal for frying and sautéing.",
+      "category": "kitchen-accessories",
+      "price": 8.99,
+      "discountPercentage": 13.35,
+      "rating": 3.4,
+      "stock": 88,
+      "tags": [
+        "kitchen tools",
+        "turners"
+      ],
+      "sku": "KIT-BRD-SLO-072",
+      "weight": 8,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ava Taylor",
+          "reviewerEmail": "ava.taylor@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Liam Smith",
+          "reviewerEmail": "liam.smith@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Gabriel Mitchell",
+          "reviewerEmail": "gabriel.mitchell@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp"
+    },
+    {
+      "id": "73",
+      "title": "Spice Rack",
+      "description": "The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within reach and neatly arranged with this stylish spice rack.",
+      "category": "kitchen-accessories",
+      "price": 19.99,
+      "discountPercentage": 12.09,
+      "rating": 4.87,
+      "stock": 79,
+      "tags": [
+        "kitchen tools",
+        "organization"
+      ],
+      "sku": "KIT-BRD-SPI-073",
+      "weight": 7,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Elena Baker",
+          "reviewerEmail": "elena.baker@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Owen Fisher",
+          "reviewerEmail": "owen.fisher@x.dummyjson.com"
+        },
+        {
+          "rating": 2,
+          "comment": "Waste of money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sadie Morales",
+          "reviewerEmail": "sadie.morales@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp"
+    },
+    {
+      "id": "74",
+      "title": "Spoon",
+      "description": "The Spoon is a versatile kitchen utensil for stirring, serving, and tasting. Its ergonomic design and durable construction make it an essential tool for every kitchen.",
+      "category": "kitchen-accessories",
+      "price": 4.99,
+      "discountPercentage": 1.53,
+      "rating": 4.03,
+      "stock": 59,
+      "tags": [
+        "kitchen tools",
+        "utensils"
+      ],
+      "sku": "KIT-BRD-SPO-074",
+      "weight": 6,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Waste of money!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Jackson Evans",
+          "reviewerEmail": "jackson.evans@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Disappointing product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Elena Baker",
+          "reviewerEmail": "elena.baker@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Bella Gonzalez",
+          "reviewerEmail": "bella.gonzalez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp"
+    },
+    {
+      "id": "75",
+      "title": "Tray",
+      "description": "The Tray is a functional and decorative item for serving snacks, appetizers, or drinks. Its stylish design makes it a versatile accessory for entertaining guests.",
+      "category": "kitchen-accessories",
+      "price": 16.99,
+      "discountPercentage": 7.48,
+      "rating": 4.62,
+      "stock": 71,
+      "tags": [
+        "serveware",
+        "trays"
+      ],
+      "sku": "KIT-BRD-TRA-075",
+      "weight": 10,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Fast shipping!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Samantha Howard",
+          "reviewerEmail": "samantha.howard@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Wilson",
+          "reviewerEmail": "benjamin.wilson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Excellent quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Caleb Nelson",
+          "reviewerEmail": "caleb.nelson@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp"
+    },
+    {
+      "id": "76",
+      "title": "Wooden Rolling Pin",
+      "description": "The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking. Its smooth surface and sturdy handles make it easy to achieve uniform thickness.",
+      "category": "kitchen-accessories",
+      "price": 11.99,
+      "discountPercentage": 9.75,
+      "rating": 2.92,
+      "stock": 80,
+      "tags": [
+        "kitchen tools",
+        "baking"
+      ],
+      "sku": "KIT-BRD-WOO-076",
+      "weight": 7,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aurora Lawson",
+          "reviewerEmail": "aurora.lawson@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "Very disappointed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ava Taylor",
+          "reviewerEmail": "ava.taylor@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Mila Hernandez",
+          "reviewerEmail": "mila.hernandez@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp"
+    },
+    {
+      "id": "77",
+      "title": "Yellow Peeler",
+      "description": "The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease. Its bright yellow color adds a cheerful touch to your kitchen gadgets.",
+      "category": "kitchen-accessories",
+      "price": 5.99,
+      "discountPercentage": 12.48,
+      "rating": 4.24,
+      "stock": 35,
+      "tags": [
+        "kitchen tools",
+        "peelers"
+      ],
+      "sku": "KIT-BRD-YEL-077",
+      "weight": 7,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 1,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Claire Foster",
+          "reviewerEmail": "claire.foster@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aaliyah Hanson",
+          "reviewerEmail": "aaliyah.hanson@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Olivia Wilson",
+          "reviewerEmail": "olivia.wilson@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp"
+    },
+    {
+      "id": "78",
+      "title": "Apple MacBook Pro 14 Inch Space Grey",
+      "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+      "category": "laptops",
+      "price": 1999.99,
+      "discountPercentage": 4.69,
+      "rating": 3.65,
+      "stock": 24,
+      "tags": [
+        "laptops",
+        "apple"
+      ],
+      "brand": "Apple",
+      "sku": "LAP-APP-APP-078",
+      "weight": 9,
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Hazel Evans",
+          "reviewerEmail": "hazel.evans@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Very happy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Christopher West",
+          "reviewerEmail": "christopher.west@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Aubrey Garcia",
+          "reviewerEmail": "aubrey.garcia@x.dummyjson.com"
+        }
+      ],
+      "images": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp"
+    },
+    {
+      "id": "b393",
+      "title": "dfdd",
+      "price": "dfgdfg",
+      "category": "dfgdfg",
+      "description": "dfgdfgd",
+      "images": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": "6324",
+      "title": "Muhammaadali ko't",
+      "price": "000.000.000",
+      "category": "electronics",
+      "description": "ASZDEXFGHJK",
+      "images": "gdsfvb"
+    }
+  ],
+  "cart": [
+    {
+      "id": "6cdc",
+      "title": "Dolce Shine Eau de",
+      "price": 69.99,
+      "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+      "productId": "9"
+    }
+  ],
+  "favorites": [],
+  "orders": [
+    {
+      "id": "ace2",
+      "products": [
+        {
+          "id": "c541",
+          "title": "Dior J'adore",
+          "price": 89.99,
+          "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+          "productId": "8"
+        }
+      ],
+      "username": "frghj",
+      "totalPrice": 89,
+      "status": "delivered"
+    },
+    {
+      "id": "a153",
+      "products": [
+        {
+          "id": "778c",
+          "title": "Dior J'adore",
+          "price": 89.99,
+          "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+          "productId": "8"
+        },
+        {
+          "id": "544b",
+          "title": "Dolce Shine Eau de",
+          "price": 69.99,
+          "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+          "productId": "9"
+        },
+        {
+          "id": "e3e4",
+          "title": "Gucci Bloom Eau de",
+          "price": 79.99,
+          "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+          "productId": "10"
+        }
+      ],
+      "username": "Muhammadali kot",
+      "totalPrice": 237,
+      "status": "delivered"
+    },
+    {
+      "id": "5a0b",
+      "products": [
+        {
+          "id": "4966",
+          "title": "Dior J'adore",
+          "price": 89.99,
+          "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+          "productId": "8"
+        },
+        {
+          "id": "7cc1",
+          "title": "Dolce Shine Eau de",
+          "price": 69.99,
+          "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+          "productId": "9"
+        },
+        {
+          "id": "cd1d",
+          "title": "Gucci Bloom Eau de",
+          "price": 79.99,
+          "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+          "productId": "10"
+        }
+      ],
+      "username": "Muhammad",
+      "totalPrice": 237,
+      "status": "canceled"
+    },
+    {
+      "id": "c3fe",
+      "products": [
+        {
+          "id": "f5e8",
+          "title": "Dior J'adore",
+          "price": 89.99,
+          "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+          "productId": "8"
+        },
+        {
+          "id": "d7a9",
+          "title": "Dolce Shine Eau de",
+          "price": 69.99,
+          "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+          "productId": "9"
+        },
+        {
+          "id": "7297",
+          "title": "Gucci Bloom Eau de",
+          "price": 79.99,
+          "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+          "productId": "10"
+        }
+      ],
+      "username": "",
+      "totalPrice": 237,
+      "status": "shipped",
+      "createdAt": "2026-03-31T04:26:32.811Z",
+      "deliveryDays": 7
+    },
+    {
+      "id": "9be4",
+      "products": [
+        {
+          "id": "4612",
+          "title": "Dior J'adore",
+          "price": 89.99,
+          "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+          "productId": "8"
+        },
+        {
+          "id": "f0da",
+          "title": "Dolce Shine Eau de",
+          "price": 69.99,
+          "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+          "productId": "9"
+        },
+        {
+          "id": "3087",
+          "title": "Gucci Bloom Eau de",
+          "price": 79.99,
+          "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+          "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+          "productId": "10"
+        },
+        {
+          "id": "8986",
+          "title": "Bedside Table African Cherry",
+          "price": 299.99,
+          "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+          "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
+          "productId": "13"
+        },
+        {
+          "id": "d735",
+          "title": "Annibale Colombo Sofa",
+          "price": 2499.99,
+          "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+          "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
+          "productId": "12"
+        }
+      ],
+      "username": "Narzullo",
+      "totalPrice": 3035,
+      "status": "processing",
+      "createdAt": "2026-04-01T11:33:26.989Z",
+      "deliveryDays": 7
+    }
+  ],
+  "profile": [
+    {
+      "name": "typicode",
+      "login": "narzi",
+      "password": "1",
+      "id": "822b"
+    }
+  ]
+}

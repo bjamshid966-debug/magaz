@@ -82,17 +82,7 @@ export default function HeroBanner() {
     }
   ];
 
-  // Har 3 sekundda avtomatik aylanish
-  useEffect(() => {
-    if (!autoplay) return;
-    
-    const interval = setInterval(() => {
-      nextSlide();
-    }, 3000);
-    
-    return () => clearInterval(interval);
-  }, [currentSlide, autoplay]);
-
+  // 1. AVVAL nextSlide va prevSlide funksiyalarini aniqlaymiz
   const nextSlide = useCallback(() => {
     if (isAnimating) return;
     setIsAnimating(true);
@@ -114,7 +104,17 @@ export default function HeroBanner() {
     setTimeout(() => setIsAnimating(false), 500);
   }, [isAnimating, currentSlide]);
 
-  // Hoverda autoplayni to'xtatish
+  // 2. KEYIN useEffect ni ishlatamiz
+  useEffect(() => {
+    if (!autoplay) return;
+    
+    const interval = setInterval(() => {
+      nextSlide();
+    }, 3000);
+    
+    return () => clearInterval(interval);
+  }, [autoplay, nextSlide]); // nextSlide ni dependency ga qo'shamiz
+
   const handleMouseEnter = useCallback(() => {
     setAutoplay(false);
   }, []);
@@ -129,7 +129,6 @@ export default function HeroBanner() {
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
-      {/* Barcha bannerlar */}
       {banners.map((banner, index) => (
         <div
           key={banner.id}
@@ -190,7 +189,7 @@ export default function HeroBanner() {
         <FiChevronRight className="text-white text-xl md:text-2xl" />
       </button>
 
-      {/* Slider Dots - 6 ta nuqta */}
+      {/* Slider Dots */}
       <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex gap-2 z-20">
         {banners.map((_, index) => (
           <button
@@ -211,7 +210,7 @@ export default function HeroBanner() {
         {currentSlide + 1} / {banners.length}
       </div>
 
-      {/* Progress Bar - Qaysi sliderda ekanligini ko'rsatadi */}
+      {/* Progress Bar */}
       <div className="absolute bottom-0 left-0 right-0 h-1 bg-white/20 z-20">
         <div 
           className="h-full bg-gradient-to-r from-[#FFD700] to-emerald-500 transition-all duration-300"

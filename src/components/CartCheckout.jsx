@@ -1,4 +1,3 @@
-// src/components/CartCheckout.jsx
 import React, { useState, useContext } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -7,7 +6,7 @@ import {
   FiX, FiTruck, FiMapPin, FiCreditCard, FiDollarSign, 
   FiCheckCircle, FiArrowLeft, FiPackage, FiHome,
   FiUser, FiPhone, FiMail, FiShoppingBag, FiMap,
-  FiAlertCircle
+  FiAlertCircle, FiClock
 } from 'react-icons/fi';
 
 export default function CartCheckout({ isOpen, onClose }) {
@@ -190,6 +189,11 @@ export default function CartCheckout({ isOpen, onClose }) {
     
     setIsProcessing(true);
 
+    // Calculate delivery time (2 days from now)
+    const deliveryDate = new Date();
+    deliveryDate.setDate(deliveryDate.getDate() + 2);
+    deliveryDate.setHours(10, 0, 0, 0);
+
     setTimeout(() => {
       const orderData = {
         id: Date.now(),
@@ -197,6 +201,7 @@ export default function CartCheckout({ isOpen, onClose }) {
         userName: customerInfo.fullName,
         userEmail: customerInfo.email,
         userPhone: customerInfo.phone,
+        userLoginMethod: user?.loginMethod || 'email',
         items: cart,
         subtotal: subtotalUSD,
         subtotalUZS: subtotalUZS,
@@ -210,6 +215,9 @@ export default function CartCheckout({ isOpen, onClose }) {
         total: totalUSD,
         totalUZS: totalUZS,
         date: new Date().toISOString(),
+        deliveryDate: deliveryDate.toISOString(),
+        estimatedDelivery: '2 kun ichida',
+        timeRemaining: 172800000, // 48 hours in milliseconds
         status: 'pending'
       };
 
@@ -218,12 +226,8 @@ export default function CartCheckout({ isOpen, onClose }) {
       setIsProcessing(false);
       setOrderPlaced(true);
       
-      showNotification('✅ Buyurtmangiz muvaffaqiyatli qabul qilindi!', 'success');
-      
-      setTimeout(() => {
-        onClose();
-      }, 2000);
-    }, 2000);
+      showNotification('✅ Buyurtmangiz muvaffaqiyatli qabul qilindi! 2 kun ichida yetkazib beriladi.', 'success');
+    }, 500);
   };
 
   if (!isOpen) return null;
@@ -234,18 +238,22 @@ export default function CartCheckout({ isOpen, onClose }) {
         <div className="fixed inset-0 bg-black/70 z-50 backdrop-blur-sm" onClick={onClose} />
         <div className="fixed inset-y-0 right-0 w-full md:w-[500px] lg:w-[600px] bg-white dark:bg-gray-800 shadow-2xl z-50 overflow-y-auto">
           <div className="flex flex-col items-center justify-center min-h-screen p-8 text-center">
-            <div className="w-24 h-24 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mb-6">
-              <FiCheckCircle className="text-5xl text-green-600" />
+            <div className="w-24 h-24 bg-gradient-to-r from-[#FFD700] to-emerald-500/20 rounded-full flex items-center justify-center mb-6">
+              <FiCheckCircle className="text-5xl text-[#FFD700]" />
             </div>
             <h2 className="text-2xl font-bold text-gray-800 dark:text-white mb-2">
               Buyurtma qabul qilindi!
             </h2>
-            <p className="text-gray-500 dark:text-gray-400 mb-6">
-              Tez orada siz bilan bog‘lanamiz
+            <p className="text-gray-500 dark:text-gray-400 mb-4">
+              2 kun ichida yetkazib beriladi
             </p>
+            <div className="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-300 mb-6">
+              <FiClock className="text-[#FFD700]" />
+              <span>Yetkazib berish vaqti: 48 soat</span>
+            </div>
             <button
               onClick={onClose}
-              className="px-6 py-3 bg-gray-800 text-white rounded-xl hover:bg-gray-700 transition"
+              className="px-6 py-3 bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 rounded-xl font-semibold hover:from-[#FDB931] hover:to-emerald-600 transition"
             >
               Bosh sahifaga qaytish
             </button>
@@ -260,10 +268,10 @@ export default function CartCheckout({ isOpen, onClose }) {
       <div className="fixed inset-0 bg-black/70 z-50 backdrop-blur-sm" onClick={onClose} />
       
       <div className="fixed inset-y-0 right-0 w-full md:w-[500px] lg:w-[600px] bg-white dark:bg-gray-800 shadow-2xl z-50 overflow-y-auto">
-        <div className="sticky top-0 bg-gray-800 text-white p-6">
+        <div className="sticky top-0 bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 p-6">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <button onClick={onClose} className="p-2 hover:bg-gray-700 rounded-xl transition">
+              <button onClick={onClose} className="p-2 hover:bg-white/20 rounded-xl transition">
                 <FiArrowLeft className="text-2xl" />
               </button>
               <h2 className="text-2xl font-bold flex items-center gap-2">
@@ -277,7 +285,7 @@ export default function CartCheckout({ isOpen, onClose }) {
         <div className="p-6 space-y-6">
           <div className="bg-gray-50 dark:bg-gray-700/50 rounded-2xl p-5">
             <h3 className="font-bold text-lg text-gray-800 dark:text-white mb-4 flex items-center gap-2">
-              <FiUser className="text-gray-600" />
+              <FiUser className="text-[#FFD700]" />
               {t('customerInfo')}
             </h3>
             <div className="space-y-3">
@@ -292,7 +300,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                     setCustomerInfo({ ...customerInfo, fullName: e.target.value });
                     if (errors.fullName) setErrors({ ...errors, fullName: '' });
                   }}
-                  className={`w-full px-4 py-3 border rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white ${
+                  className={`w-full px-4 py-3 border rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white ${
                     errors.fullName ? 'border-red-500 bg-red-50 dark:bg-red-900/20' : 'border-gray-200 dark:border-gray-600'
                   }`}
                   placeholder={t('enterFullName')}
@@ -314,7 +322,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                     setCustomerInfo({ ...customerInfo, phone: e.target.value });
                     if (errors.phone) setErrors({ ...errors, phone: '' });
                   }}
-                  className={`w-full px-4 py-3 border rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white ${
+                  className={`w-full px-4 py-3 border rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white ${
                     errors.phone ? 'border-red-500 bg-red-50 dark:bg-red-900/20' : 'border-gray-200 dark:border-gray-600'
                   }`}
                   placeholder="+998 90 123 45 67"
@@ -333,7 +341,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                   type="email"
                   value={customerInfo.email}
                   onChange={(e) => setCustomerInfo({ ...customerInfo, email: e.target.value })}
-                  className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white"
+                  className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white"
                   placeholder="email@example.com"
                 />
               </div>
@@ -342,7 +350,7 @@ export default function CartCheckout({ isOpen, onClose }) {
 
           <div className="bg-gray-50 dark:bg-gray-700/50 rounded-2xl p-5">
             <h3 className="font-bold text-lg text-gray-800 dark:text-white mb-4 flex items-center gap-2">
-              <FiTruck className="text-gray-600" />
+              <FiTruck className="text-[#FFD700]" />
               {t('deliveryMethod')}
             </h3>
             
@@ -353,11 +361,11 @@ export default function CartCheckout({ isOpen, onClose }) {
                   setErrors({ ...errors, region: '', address: '', pickupLocation: '' });
                 }}
                 className={`p-4 rounded-xl border-2 transition ${deliveryMethod === 'delivery'
-                  ? 'border-gray-600 bg-gray-100 dark:bg-gray-800'
+                  ? 'border-[#FFD700] bg-[#FFD700]/10'
                   : 'border-gray-200 dark:border-gray-600'
                 }`}
               >
-                <FiTruck className="mx-auto text-2xl mb-2" />
+                <FiTruck className="mx-auto text-2xl mb-2 text-[#FFD700]" />
                 <p className="font-medium text-sm">{t('delivery')}</p>
                 <p className="text-xs text-gray-500">{DELIVERY_PRICE.toLocaleString()} so‘m</p>
               </button>
@@ -367,11 +375,11 @@ export default function CartCheckout({ isOpen, onClose }) {
                   setErrors({ ...errors, address: '', pickupLocation: '' });
                 }}
                 className={`p-4 rounded-xl border-2 transition ${deliveryMethod === 'pickup'
-                  ? 'border-gray-600 bg-gray-100 dark:bg-gray-800'
+                  ? 'border-[#FFD700] bg-[#FFD700]/10'
                   : 'border-gray-200 dark:border-gray-600'
                 }`}
               >
-                <FiHome className="mx-auto text-2xl mb-2" />
+                <FiHome className="mx-auto text-2xl mb-2 text-[#FFD700]" />
                 <p className="font-medium text-sm">{t('pickup')}</p>
                 <p className="text-xs text-gray-500">{t('free')}</p>
               </button>
@@ -389,7 +397,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                     setPickupLocation('');
                     if (errors.region) setErrors({ ...errors, region: '' });
                   }}
-                  className={`w-full px-4 py-3 border rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white ${
+                  className={`w-full px-4 py-3 border rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white ${
                     errors.region ? 'border-red-500 bg-red-50 dark:bg-red-900/20' : 'border-gray-200 dark:border-gray-600'
                   }`}
                 >
@@ -413,7 +421,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                       type="text"
                       value={district}
                       onChange={(e) => setDistrict(e.target.value)}
-                      className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white"
+                      className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white"
                       placeholder={t('enterDistrict')}
                     />
                   </div>
@@ -428,7 +436,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                         setAddress(e.target.value);
                         if (errors.address) setErrors({ ...errors, address: '' });
                       }}
-                      className={`w-full px-4 py-3 border rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white ${
+                      className={`w-full px-4 py-3 border rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white ${
                         errors.address ? 'border-red-500 bg-red-50 dark:bg-red-900/20' : 'border-gray-200 dark:border-gray-600'
                       }`}
                       placeholder={t('enterAddress')}
@@ -467,12 +475,12 @@ export default function CartCheckout({ isOpen, onClose }) {
                             }}
                             className={`w-full p-4 text-left rounded-xl border-2 transition ${
                               pickupLocation === loc.name
-                                ? 'border-gray-600 bg-gray-100 dark:bg-gray-800'
+                                ? 'border-[#FFD700] bg-[#FFD700]/10'
                                 : 'border-gray-200 dark:border-gray-600 hover:border-gray-400'
                             } ${errors.pickupLocation && !pickupLocation ? 'border-red-500' : ''}`}
                           >
                             <div className="flex items-start gap-3">
-                              <FiMapPin className="text-gray-600 mt-1 flex-shrink-0" />
+                              <FiMapPin className="text-[#FFD700] mt-1 flex-shrink-0" />
                               <div>
                                 <p className="font-medium text-sm text-gray-800 dark:text-white">{loc.name}</p>
                                 <p className="text-xs text-gray-500 mt-1">{loc.address}</p>
@@ -495,7 +503,7 @@ export default function CartCheckout({ isOpen, onClose }) {
 
           <div className="bg-gray-50 dark:bg-gray-700/50 rounded-2xl p-5">
             <h3 className="font-bold text-lg text-gray-800 dark:text-white mb-4 flex items-center gap-2">
-              <FiCreditCard className="text-gray-600" />
+              <FiCreditCard className="text-[#FFD700]" />
               {t('paymentMethod')}
             </h3>
             
@@ -507,11 +515,11 @@ export default function CartCheckout({ isOpen, onClose }) {
                   setErrors({ ...errors, cardNumber: '', expiryDate: '', cvv: '', cardHolder: '' });
                 }}
                 className={`p-4 rounded-xl border-2 transition ${paymentMethod === 'cash'
-                  ? 'border-gray-600 bg-gray-100 dark:bg-gray-800'
+                  ? 'border-[#FFD700] bg-[#FFD700]/10'
                   : 'border-gray-200 dark:border-gray-600'
                 }`}
               >
-                <FiDollarSign className="mx-auto text-2xl mb-2" />
+                <FiDollarSign className="mx-auto text-2xl mb-2 text-[#FFD700]" />
                 <p className="font-medium text-sm">{t('cash')}</p>
               </button>
               <button
@@ -520,11 +528,11 @@ export default function CartCheckout({ isOpen, onClose }) {
                   setShowCardForm(true);
                 }}
                 className={`p-4 rounded-xl border-2 transition ${paymentMethod === 'card'
-                  ? 'border-gray-600 bg-gray-100 dark:bg-gray-800'
+                  ? 'border-[#FFD700] bg-[#FFD700]/10'
                   : 'border-gray-200 dark:border-gray-600'
                 }`}
               >
-                <FiCreditCard className="mx-auto text-2xl mb-2" />
+                <FiCreditCard className="mx-auto text-2xl mb-2 text-[#FFD700]" />
                 <p className="font-medium text-sm">{t('card')}</p>
               </button>
             </div>
@@ -539,7 +547,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                     value={cardDetails.cardNumber}
                     onChange={handleCardInputChange}
                     placeholder="1234 5678 9012 3456"
-                    className={`w-full pl-10 pr-4 py-3 border rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white ${
+                    className={`w-full pl-10 pr-4 py-3 border rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white ${
                       errors.cardNumber ? 'border-red-500 bg-red-50 dark:bg-red-900/20' : 'border-gray-200 dark:border-gray-600'
                     }`}
                     maxLength="19"
@@ -556,7 +564,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                       value={cardDetails.expiryDate}
                       onChange={handleCardInputChange}
                       placeholder="MM/YY"
-                      className={`w-full px-4 py-3 border rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white ${
+                      className={`w-full px-4 py-3 border rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white ${
                         errors.expiryDate ? 'border-red-500 bg-red-50 dark:bg-red-900/20' : 'border-gray-200 dark:border-gray-600'
                       }`}
                       maxLength="5"
@@ -572,7 +580,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                       value={cardDetails.cvv}
                       onChange={handleCardInputChange}
                       placeholder="CVV"
-                      className={`w-full px-4 py-3 border rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white ${
+                      className={`w-full px-4 py-3 border rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white ${
                         errors.cvv ? 'border-red-500 bg-red-50 dark:bg-red-900/20' : 'border-gray-200 dark:border-gray-600'
                       }`}
                       maxLength="4"
@@ -588,7 +596,7 @@ export default function CartCheckout({ isOpen, onClose }) {
                   value={cardDetails.cardHolder}
                   onChange={handleCardInputChange}
                   placeholder={t('cardHolderName')}
-                  className={`w-full px-4 py-3 border rounded-xl focus:border-gray-500 focus:outline-none dark:bg-gray-700 dark:text-white ${
+                  className={`w-full px-4 py-3 border rounded-xl focus:border-[#FFD700] focus:outline-none dark:bg-gray-700 dark:text-white ${
                     errors.cardHolder ? 'border-red-500 bg-red-50 dark:bg-red-900/20' : 'border-gray-200 dark:border-gray-600'
                   }`}
                 />
@@ -607,7 +615,7 @@ export default function CartCheckout({ isOpen, onClose }) {
 
           <div className="bg-gray-50 dark:bg-gray-700/50 rounded-2xl p-5">
             <h3 className="font-bold text-lg text-gray-800 dark:text-white mb-4 flex items-center gap-2">
-              <FiPackage className="text-gray-600" />
+              <FiPackage className="text-[#FFD700]" />
               {t('orderSummary')}
             </h3>
             
@@ -645,16 +653,23 @@ export default function CartCheckout({ isOpen, onClose }) {
                 </div>
               </div>
             </div>
+            
+            <div className="mt-4 p-3 bg-[#FFD700]/10 rounded-xl border border-[#FFD700]/30">
+              <div className="flex items-center gap-2 text-sm">
+                <FiClock className="text-[#FFD700]" />
+                <span className="text-gray-700 dark:text-gray-300">Yetkazib berish vaqti: <strong className="text-[#FFD700]">2 kun (48 soat)</strong></span>
+              </div>
+            </div>
           </div>
 
           <button
             onClick={handlePlaceOrder}
             disabled={isProcessing}
-            className="w-full py-4 bg-gray-800 text-white rounded-xl font-bold hover:bg-gray-700 transition transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl disabled:opacity-50"
+            className="w-full py-4 bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 rounded-xl font-bold hover:from-[#FDB931] hover:to-emerald-600 transition transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl disabled:opacity-50"
           >
             {isProcessing ? (
               <>
-                <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                <div className="w-5 h-5 border-2 border-gray-900 border-t-transparent rounded-full animate-spin" />
                 {t('processing')}
               </>
             ) : (

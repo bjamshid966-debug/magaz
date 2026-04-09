@@ -1,13 +1,13 @@
-// src/admin/AdminPanel.jsx
 import React, { useState, useContext, useMemo, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { MyContext } from '../context/MyContext';
 import { 
   FiGrid, FiPackage, FiShoppingBag, FiUsers, FiSettings,
   FiLogOut, FiEdit2, FiTrash2, FiSearch, FiMenu, FiHome,
-  FiChevronDown, FiMessageCircle, FiAlertCircle, FiUser, FiLock,
+  FiChevronDown, FiAlertCircle, FiUser, FiLock,
   FiPlus, FiX, FiEye, FiStar, FiClock, FiDollarSign, FiTrendingUp,
-  FiCalendar, FiTag, FiActivity, FiBell, FiMoon, FiSun, FiGift
+  FiCalendar, FiTag, FiActivity, FiBell, FiMoon, FiSun, FiPackage as FiBoxIcon,
+  FiTruck, FiMapPin, FiCheckCircle, FiXCircle
 } from 'react-icons/fi';
 
 import OrdersTab from './components/OrdersTab';
@@ -21,8 +21,25 @@ import SettingsTab from './components/SettingsTab';
 
 export default function AdminPanel() {
   const navigate = useNavigate();
-  const { products, orders, signOut, deleteProduct, addProduct, updateProduct, user, showNotification, darkMode, setDarkMode } = useContext(MyContext);
+  const { 
+    products, 
+    orders, 
+    signOut, 
+    deleteProduct, 
+    addProduct, 
+    updateProduct, 
+    user, 
+    showNotification, 
+    darkMode, 
+    setDarkMode,
+    users: contextUsers,
+    updateUserStatus,
+    deleteUser: deleteUserFromContext,
+    updateOrder,
+    addOrder
+  } = useContext(MyContext);
 
+  // Auth management
   const isAdminUser = user && user.role === 'admin';
   const [isAuthenticated, setIsAuthenticated] = useState(() => {
     const savedAuth = localStorage.getItem('adminAuth');
@@ -31,6 +48,7 @@ export default function AdminPanel() {
   const [loginForm, setLoginForm] = useState({ username: '', password: '' });
   const [loginError, setLoginError] = useState('');
 
+  // Tab and UI states
   const [activeTab, setActiveTab] = useState('dashboard');
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [showAddModal, setShowAddModal] = useState(false);
@@ -45,8 +63,9 @@ export default function AdminPanel() {
   const [showProfileMenu, setShowProfileMenu] = useState(false);
   const [notifications, setNotifications] = useState([]);
   const [showNotifications, setShowNotifications] = useState(false);
-  const [showHotDeals, setShowHotDeals] = useState(true);
+  const [usersSearchTerm, setUsersSearchTerm] = useState('');
   
+  // New product form state
   const [newProduct, setNewProduct] = useState({
     title: '',
     description: '',
@@ -66,25 +85,28 @@ export default function AdminPanel() {
   const [imagePreview, setImagePreview] = useState(null);
   const [uploading, setUploading] = useState(false);
 
-  const [users, setUsers] = useState(() => JSON.parse(localStorage.getItem('users') || '[]'));
+  const users = contextUsers || [];
 
+  // Load notifications from pending orders
   useEffect(() => {
-    if (orders.length > 0 && notifications.length === 0) {
-      const latestOrder = orders[0];
-      if (latestOrder && latestOrder.status === 'pending') {
-        setNotifications(prev => [{
-          id: Date.now(),
+    if (orders && orders.length > 0) {
+      const pendingOrders = orders.filter(o => o.status === 'pending');
+      if (pendingOrders.length > 0 && notifications.length === 0) {
+        const notifList = pendingOrders.slice(0, 5).map(order => ({
+          id: `notif-${order.id}`,
           type: 'order',
           title: 'Yangi buyurtma',
-          message: `#${latestOrder.id} - ${latestOrder.userName}`,
-          orderId: latestOrder.id,
-          time: new Date().toISOString(),
+          message: `#${order.id} - ${order.userName || 'Noma\'lum'} - $${order.total?.toFixed(2)}`,
+          orderId: order.id,
+          time: order.date,
           read: false
-        }, ...prev]);
+        }));
+        setNotifications(notifList);
       }
     }
-  }, [orders]);
+  }, [orders, notifications.length]);
 
+  // Calculate statistics
   const stats = useMemo(() => {
     const today = new Date();
     const weekAgo = new Date(today);
@@ -115,19 +137,26 @@ export default function AdminPanel() {
     const recentActivities = [
       ...orders.slice(0, 3).map(o => ({ 
         type: 'order', 
-        message: `Yangi buyurtma #${o.id}`, 
-        time: '5 min oldin',
+        message: `Buyurtma #${o.id} - ${o.userName || 'Noma\'lum'}`, 
+        time: o.date ? new Date(o.date).toLocaleTimeString('uz-UZ') : 'Vaqt noma\'lum',
         icon: FiShoppingBag,
-        color: 'from-emerald-500 to-emerald-600'
+        color: 'from-yellow-500 to-emerald-500'
       })),
       ...products.slice(0, 2).map(p => ({ 
         type: 'product', 
         message: `${p.title} qo'shildi`, 
-        time: '1 soat oldin',
-        icon: FiPackage,
-        color: 'from-[#FFD700] to-[#FDB931]'
+        time: p.createdAt ? new Date(p.createdAt).toLocaleTimeString('uz-UZ') : '1 soat oldin',
+        icon: FiBoxIcon,
+        color: 'from-purple-600 to-pink-600'
       }))
     ];
+    
+    const activeUsers = users.filter(u => u.status !== 'banned').length;
+    const bannedUsers = users.filter(u => u.status === 'banned').length;
+    const newUsers = users.filter(u => {
+      if (!u.createdAt) return false;
+      return new Date(u.createdAt) >= weekAgo;
+    }).length;
     
     return {
       totalRevenue,
@@ -144,478 +173,381 @@ export default function AdminPanel() {
       revenueByMonth: [],
       popularCategories,
       userStats: {
-        active: users.filter(u => u.status !== 'banned').length,
-        banned: users.filter(u => u.status === 'banned').length,
-        new: users.filter(u => new Date(u.createdAt) >= weekAgo).length
+        active: activeUsers,
+        banned: bannedUsers,
+        new: newUsers
       }
     };
   }, [products, orders, users]);
 
   const categories = useMemo(() => ['all', ...new Set(products.map(p => p.category))], [products]);
 
+  // Login handler
   const handleLogin = (e) => {
     e.preventDefault();
     if (loginForm.username === '1' && loginForm.password === '2') {
       setIsAuthenticated(true);
-      setLoginError('');
       localStorage.setItem('adminAuth', 'true');
-      showNotification('Admin panelga xush kelibsiz!', 'success');
+      setLoginForm({ username: '', password: '' });
+      setLoginError('');
+      showNotification('Admin paneliga xush kelibsiz!', 'success');
     } else {
-      setLoginError('Login yoki parol noto\'g\'ri');
+      setLoginError('Login yoki parol noto\'g\'ri!');
     }
   };
 
-  const handleLogout = () => {
-    setIsAuthenticated(false);
-    localStorage.removeItem('adminAuth');
-    if (signOut) signOut();
-    showNotification('Admin paneldan chiqildi', 'info');
-    navigate('/');
-  };
-
+  // Product handlers
   const handleAddProduct = (e) => {
     e.preventDefault();
-    const productToAdd = {
-      ...newProduct,
-      id: Date.now(),
-      price: parseFloat(newProduct.price),
-      rating: parseFloat(newProduct.rating),
-      stock: parseInt(newProduct.stock),
-      chapters: parseInt(newProduct.chapters),
-      year: parseInt(newProduct.year),
-      discountPercentage: parseFloat(newProduct.discountPercentage || 0),
-      images: [newProduct.thumbnail],
-      createdAt: new Date().toISOString(),
-      views: 0,
-      likes: 0
-    };
-    addProduct(productToAdd);
-    setShowAddModal(false);
+    if (!newProduct.title || !newProduct.description || !newProduct.price || !newProduct.category || !newProduct.thumbnail) {
+      showNotification('Barcha qatorlarni to\'ldiring!', 'error');
+      return;
+    }
+    addProduct(newProduct);
     setNewProduct({
-      title: '', description: '', price: '', category: '', thumbnail: '',
-      rating: 5, stock: 100, author: '', status: 'ongoing', chapters: 1,
-      year: new Date().getFullYear(), discountPercentage: 0,
-      material: 'Qog\'oz', dimensions: '14x21 sm'
+      title: '',
+      description: '',
+      price: '',
+      category: '',
+      thumbnail: '',
+      rating: 5,
+      stock: 100,
+      author: '',
+      status: 'ongoing',
+      chapters: 1,
+      year: new Date().getFullYear(),
+      discountPercentage: 0,
+      material: 'Qog\'oz',
+      dimensions: '14x21 sm'
     });
     setImagePreview(null);
-    showNotification('Yangi manga muvaffaqiyatli qo\'shildi!', 'success');
+    setShowAddModal(false);
   };
 
   const handleDeleteProduct = (id, title) => {
-    if (window.confirm(`${title} mangasini o'chirishni xohlaysizmi?`)) {
+    if (window.confirm(`${title} o'chirilsinmi?`)) {
       deleteProduct(id, title);
     }
   };
 
-  const toggleUserBan = (userId) => {
-    const updatedUsers = users.map(u => 
-      u.id === userId 
-        ? { ...u, status: u.status === 'banned' ? 'active' : 'banned' }
-        : u
-    );
-    setUsers(updatedUsers);
-    localStorage.setItem('users', JSON.stringify(updatedUsers));
-    showNotification(`Foydalanuvchi ${updatedUsers.find(u => u.id === userId)?.status === 'banned' ? 'bloklandi' : 'blokdan chiqarildi'}`, 'info');
+  const handleEditProduct = (product) => {
+    setEditingProduct(product);
+    setShowEditModal(true);
   };
 
-  const deleteUser = (userId, userName) => {
-    if (window.confirm(`${userName} foydalanuvchisini o'chirishni xohlaysizmi?`)) {
-      const updatedUsers = users.filter(u => u.id !== userId);
-      setUsers(updatedUsers);
-      localStorage.setItem('users', JSON.stringify(updatedUsers));
-      showNotification(`${userName} o'chirildi`, 'success');
+  const handleUpdateProduct = (id, updatedProduct) => {
+    updateProduct(id, updatedProduct);
+    setShowEditModal(false);
+  };
+
+  // User handlers
+  const toggleUserBan = (userId) => {
+    const user = users.find(u => u.id === userId);
+    if (user) {
+      const newStatus = user.status === 'banned' ? 'active' : 'banned';
+      updateUserStatus(userId, newStatus);
     }
   };
 
-  const markNotificationRead = (notificationId) => {
-    setNotifications(prev =>
-      prev.map(n => n.id === notificationId ? { ...n, read: true } : n)
-    );
+  const deleteUser = (userId, userName) => {
+    if (window.confirm(`${userName} o'chirilsinmi?`)) {
+      deleteUserFromContext(userId);
+    }
   };
 
-  const clearNotifications = () => {
-    setNotifications([]);
-    setShowNotifications(false);
+  const handleViewUser = (user) => {
+    setSelectedUser(user);
+    setShowUserModal(true);
   };
 
-  const unreadCount = notifications.filter(n => !n.read).length;
+  // Logout handler
+  const handleLogout = () => {
+    signOut();
+    setIsAuthenticated(false);
+    navigate('/admin');
+  };
 
+  // Order status handler
+  const handleUpdateOrderStatus = (orderId, newStatus) => {
+    const order = orders.find(o => o.id === orderId);
+    if (order) {
+      updateOrder(orderId, { status: newStatus });
+    }
+  };
+
+  // Login UI
   if (!isAuthenticated) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-[#0F172A] to-[#1E293B] flex items-center justify-center p-4">
-        <div className="relative w-full max-w-md">
-          <div className="absolute inset-0 bg-gradient-to-r from-[#FFD700] to-emerald-500 rounded-3xl blur-3xl opacity-20 animate-pulse"></div>
-          <div className="relative bg-white/10 backdrop-blur-xl rounded-3xl shadow-2xl p-8 border border-white/20">
+      <div className="min-h-screen bg-gradient-to-br from-yellow-500 via-emerald-500 to-blue-600 flex items-center justify-center p-4">
+        <div className="w-full max-w-md">
+          <div className="bg-white dark:bg-slate-800 rounded-3xl shadow-2xl p-8">
             <div className="text-center mb-8">
-              <div className="relative w-24 h-24 mx-auto mb-4">
-                <div className="absolute inset-0 bg-gradient-to-r from-[#FFD700] to-emerald-500 rounded-2xl animate-spin-slow"></div>
-                <div className="absolute inset-2 bg-black/50 backdrop-blur-md rounded-xl flex items-center justify-center">
-                  <FiPackage className="text-4xl text-[#FFD700]" />
-                </div>
+              <div className="w-16 h-16 bg-gradient-to-r from-yellow-500 to-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <FiLock className="text-white text-2xl" />
               </div>
-              <h2 className="text-4xl font-black bg-gradient-to-r from-[#FFD700] to-emerald-500 bg-clip-text text-transparent mb-2">
+              <h1 className="text-3xl font-black bg-gradient-to-r from-yellow-500 to-emerald-500 bg-clip-text text-transparent">
                 Admin Panel
-              </h2>
-              <p className="text-white/60">Manga platformasini boshqaring</p>
+              </h1>
+              <p className="text-gray-500 dark:text-gray-400 mt-2">salom Dukoni Admin</p>
             </div>
-            
-            <form onSubmit={handleLogin} className="space-y-5">
-              <div className="space-y-2">
-                <label className="block text-sm font-medium text-white/80">Foydalanuvchi nomi</label>
-                <div className="relative group">
-                  <div className="relative">
-                    <FiUser className="absolute left-4 top-1/2 transform -translate-y-1/2 text-white/40" />
-                    <input
-                      type="text"
-                      value={loginForm.username}
-                      onChange={(e) => setLoginForm({ ...loginForm, username: e.target.value })}
-                      className="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-[#FFD700] transition"
-                      placeholder="admin"
-                    />
-                  </div>
-                </div>
+
+            <form onSubmit={handleLogin} className="space-y-4">
+              <div>
+                <label className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">
+                  Login
+                </label>
+                <input
+                  type="text"
+                  value={loginForm.username}
+                  onChange={(e) => setLoginForm({ ...loginForm, username: e.target.value })}
+                  placeholder="Login kiriting"
+                  className="w-full px-4 py-3 border-2 border-gray-200 dark:border-gray-700 rounded-xl focus:border-yellow-500 focus:outline-none dark:bg-slate-700 dark:text-white"
+                />
               </div>
-              
-              <div className="space-y-2">
-                <label className="block text-sm font-medium text-white/80">Parol</label>
-                <div className="relative group">
-                  <div className="relative">
-                    <FiLock className="absolute left-4 top-1/2 transform -translate-y-1/2 text-white/40" />
-                    <input
-                      type="password"
-                      value={loginForm.password}
-                      onChange={(e) => setLoginForm({ ...loginForm, password: e.target.value })}
-                      className="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-[#FFD700] transition"
-                      placeholder="••••••••"
-                    />
-                  </div>
-                </div>
+
+              <div>
+                <label className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">
+                  Parol
+                </label>
+                <input
+                  type="password"
+                  value={loginForm.password}
+                  onChange={(e) => setLoginForm({ ...loginForm, password: e.target.value })}
+                  placeholder="Parol kiriting"
+                  className="w-full px-4 py-3 border-2 border-gray-200 dark:border-gray-700 rounded-xl focus:border-yellow-500 focus:outline-none dark:bg-slate-700 dark:text-white"
+                />
               </div>
-              
+
               {loginError && (
-                <div className="bg-red-500/20 border border-red-500/50 text-red-200 p-4 rounded-xl flex items-center gap-2">
-                  <FiAlertCircle />
-                  {loginError}
+                <div className="p-3 bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 rounded-xl flex items-center gap-2">
+                  <FiAlertCircle /> {loginError}
                 </div>
               )}
-              
+
+              <p className="text-xs text-gray-500 dark:text-gray-400 text-center">
+                Test: Login: <span className="font-bold">1</span> | Parol: <span className="font-bold">2</span>
+              </p>
+
               <button
                 type="submit"
-                className="w-full py-4 bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 rounded-xl font-semibold hover:from-[#FDB931] hover:to-emerald-600 transition transform hover:scale-[1.02] active:scale-[0.98] shadow-xl"
+                className="w-full py-3 bg-gradient-to-r from-yellow-500 to-emerald-500 text-gray-900 rounded-xl font-bold hover:from-yellow-600 hover:to-emerald-600 transition transform hover:scale-105 shadow-lg"
               >
                 Kirish
               </button>
             </form>
-
-            <div className="mt-6 p-4 bg-white/5 rounded-xl border border-white/10">
-              <p className="text-sm text-center text-white/60">
-                <span className="font-bold text-[#FFD700]">Admin:</span> 1 / 2
-              </p>
-            </div>
           </div>
         </div>
       </div>
     );
   }
 
+  // Main Admin Panel UI
   return (
-    <div className={darkMode ? 'dark' : ''}>
-      <div className="min-h-screen bg-gradient-to-br from-[#F1F5F9] to-[#E2E8F0] dark:bg-gradient-to-br dark:from-[#0F172A] dark:to-[#1E293B] transition-colors duration-300">
-        
-        {/* Hot Deals Banner for Admin */}
-        {showHotDeals && (
-          <div className="fixed top-0 left-0 right-0 z-[60] bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 py-2 text-center text-sm font-medium animate-pulse">
-            <div className="flex items-center justify-center gap-4">
-              <FiGift className="text-xl" />
-              <span>🔥 ADMIN: 3 yangi buyurtma kutilmoqda! Tezroq ko'rib chiqing!</span>
-              <button 
-                onClick={() => setShowHotDeals(false)}
-                className="ml-2 text-gray-900 hover:text-white transition"
-              >
-                ✕
-              </button>
+    <div className="min-h-screen bg-gray-50 dark:bg-[#0F172A]">
+      {/* Header */}
+      <header className="sticky top-0 z-40 bg-white/80 dark:bg-[#1E293B]/80 backdrop-blur-xl border-b border-gray-200 dark:border-gray-700 shadow-sm">
+        <div className="px-8 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-4">
+            <button
+              onClick={() => setSidebarOpen(!sidebarOpen)}
+              className="p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-xl transition"
+            >
+              <FiMenu className="text-xl" />
+            </button>
+            <div>
+              <h1 className="text-2xl font-black bg-gradient-to-r from-yellow-500 to-emerald-500 bg-clip-text text-transparent">
+                Salom Dukoni
+              </h1>
+              <p className="text-xs text-gray-500 dark:text-gray-400">Admin Dashboard</p>
             </div>
           </div>
-        )}
 
-        {/* Header */}
-        <header className={`bg-white/80 dark:bg-[#1E293B]/80 backdrop-blur-xl border-b border-gray-200 dark:border-gray-700 sticky top-0 z-50 ${showHotDeals ? 'mt-8' : ''}`}>
-          <div className="px-6 h-20 flex items-center justify-between">
-            <div className="flex items-center gap-4">
-              <button 
-                onClick={() => setSidebarOpen(!sidebarOpen)} 
-                className="p-3 bg-white dark:bg-[#1E293B] rounded-xl border border-gray-200 dark:border-gray-700 hover:border-[#FFD700] transition"
-              >
-                <FiMenu className="text-gray-600 dark:text-gray-300" />
-              </button>
-              
-              <div className="flex items-center gap-3">
-                <div className="relative">
-                  <div className="absolute inset-0 bg-gradient-to-r from-[#FFD700] to-emerald-500 rounded-xl blur-lg opacity-50"></div>
-                  <div className="relative w-12 h-12 rounded-xl bg-gradient-to-br from-[#FFD700] to-emerald-500 flex items-center justify-center shadow-2xl">
-                    <FiPackage className="text-gray-900 text-xl" />
-                  </div>
-                </div>
-                <div>
-                  <h1 className="text-2xl font-black bg-gradient-to-r from-[#FFD700] to-emerald-500 bg-clip-text text-transparent">
-                    Admin Panel
-                  </h1>
-                  <p className="text-xs text-gray-500 dark:text-gray-400">Boshqaruv paneli</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-3">
-              {/* Dark Mode Toggle */}
+          <div className="flex items-center gap-4">
+            {/* Notifications */}
+            <div className="relative">
               <button
-                onClick={() => setDarkMode(!darkMode)}
-                className="p-2.5 rounded-xl bg-white dark:bg-[#1E293B] border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:border-[#FFD700] transition"
+                onClick={() => setShowNotifications(!showNotifications)}
+                className="relative p-2 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-xl transition"
               >
-                {darkMode ? <FiSun className="text-[#FFD700]" /> : <FiMoon />}
+                <FiBell className="text-xl" />
+                {stats.pendingOrders > 0 && (
+                  <span className="absolute top-1 right-1 w-5 h-5 bg-red-500 text-white rounded-full text-xs font-bold flex items-center justify-center">
+                    {stats.pendingOrders}
+                  </span>
+                )}
               </button>
 
-              {/* Notifications */}
-              <div className="relative">
-                <button
-                  onClick={() => setShowNotifications(!showNotifications)}
-                  className="relative p-2.5 rounded-xl bg-white dark:bg-[#1E293B] border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:border-[#FFD700] transition"
-                >
-                  <FiBell />
-                  {unreadCount > 0 && (
-                    <span className="absolute -top-1 -right-1 w-5 h-5 bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 text-xs font-bold rounded-full flex items-center justify-center">
-                      {unreadCount}
-                    </span>
-                  )}
-                </button>
-                
-                {showNotifications && (
-                  <div className="absolute right-0 mt-2 w-80 bg-white dark:bg-[#1E293B] rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700 overflow-hidden z-50">
-                    <div className="p-4 border-b border-gray-200 dark:border-gray-700 flex justify-between items-center">
-                      <h3 className="font-semibold text-gray-800 dark:text-white">Bildirishnomalar</h3>
-                      <button onClick={clearNotifications} className="text-xs text-[#FFD700] hover:underline">
-                        Tozalash
-                      </button>
-                    </div>
-                    <div className="max-h-96 overflow-y-auto">
-                      {notifications.length === 0 ? (
-                        <div className="p-8 text-center text-gray-500">
-                          <FiBell className="mx-auto text-3xl mb-2 opacity-30" />
-                          <p>Bildirishnomalar yo'q</p>
+              {showNotifications && (
+                <div className="absolute right-0 mt-2 w-80 bg-white dark:bg-[#1E293B] rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700 overflow-hidden z-50 max-h-96 overflow-y-auto">
+                  <div className="p-4 bg-gradient-to-r from-yellow-500 to-emerald-500 text-gray-900 font-bold">
+                    Bildirishnomalar ({stats.pendingOrders})
+                  </div>
+                  <div className="p-2 space-y-2">
+                    {notifications.length === 0 ? (
+                      <div className="p-4 text-center text-gray-500 text-sm">
+                        Hech qanday bildirishnoma yo'q
+                      </div>
+                    ) : (
+                      notifications.map(notif => (
+                        <div key={notif.id} className="p-3 bg-gray-50 dark:bg-gray-700/50 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition cursor-pointer">
+                          <p className="font-medium text-sm text-gray-800 dark:text-white">{notif.title}</p>
+                          <p className="text-xs text-gray-500 mt-1">{notif.message}</p>
+                          <p className="text-xs text-gray-400 mt-1">
+                            {notif.time ? new Date(notif.time).toLocaleTimeString('uz-UZ') : 'Vaqt noma\'lum'}
+                          </p>
                         </div>
-                      ) : (
-                        notifications.map(notif => (
-                          <div
-                            key={notif.id}
-                            onClick={() => {
-                              markNotificationRead(notif.id);
-                              if (notif.orderId) {
-                                setActiveTab('orders');
-                                setShowNotifications(false);
-                              }
-                            }}
-                            className={`p-4 border-b border-gray-100 dark:border-gray-700 cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-700/50 transition ${
-                              !notif.read ? 'bg-[#FFD700]/10' : ''
-                            }`}
-                          >
-                            <div className="flex gap-3">
-                              <div className="w-10 h-10 rounded-xl bg-gradient-to-r from-[#FFD700] to-emerald-500 flex items-center justify-center text-gray-900">
-                                <FiShoppingBag />
-                              </div>
-                              <div className="flex-1">
-                                <p className="font-medium text-gray-800 dark:text-white">{notif.title}</p>
-                                <p className="text-sm text-gray-500">{notif.message}</p>
-                                <p className="text-xs text-gray-400 mt-1">{new Date(notif.time).toLocaleTimeString()}</p>
-                              </div>
-                            </div>
-                          </div>
-                        ))
-                      )}
-                    </div>
+                      ))
+                    )}
                   </div>
-                )}
-              </div>
+                </div>
+              )}
+            </div>
 
-              <div className="hidden md:block relative">
-                <FiSearch className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
-                <input
-                  type="text"
-                  placeholder="Qidirish..."
-                  value={searchTerm}
-                  onChange={(e) => setSearchTerm(e.target.value)}
-                  className="w-64 pl-12 pr-4 py-2.5 bg-white dark:bg-[#1E293B] border border-gray-200 dark:border-gray-700 rounded-xl focus:border-[#FFD700] focus:outline-none dark:text-white"
-                />
-              </div>
+            {/* Profile Menu */}
+            <div className="relative">
+              <button
+                onClick={() => setShowProfileMenu(!showProfileMenu)}
+                className="flex items-center gap-2 p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-xl transition"
+              >
+                <div className="w-8 h-8 rounded-lg bg-gradient-to-r from-yellow-500 to-emerald-500 flex items-center justify-center text-white font-bold">
+                  A
+                </div>
+                <FiChevronDown className="text-gray-400" />
+              </button>
 
-              <div className="relative">
-                <button 
-                  onClick={() => setShowProfileMenu(!showProfileMenu)} 
-                  className="flex items-center gap-3 p-2 bg-white dark:bg-[#1E293B] rounded-xl border border-gray-200 dark:border-gray-700 hover:border-[#FFD700] transition"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#FFD700] to-emerald-500 flex items-center justify-center text-gray-900 font-bold">
-                    A
+              {showProfileMenu && (
+                <div className="absolute right-0 mt-2 w-64 bg-white dark:bg-[#1E293B] rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700 overflow-hidden z-50">
+                  <div className="p-4 bg-gradient-to-r from-yellow-500 to-emerald-500 text-gray-900">
+                    <p className="font-bold">Administrator</p>
+                    <p className="text-xs opacity-75">admin@salom.uz</p>
                   </div>
-                  <div className="hidden md:block text-left">
-                    <p className="text-sm font-medium text-gray-800 dark:text-white">Administrator</p>
-                    <p className="text-xs text-gray-500">Super Admin</p>
+                  <div className="p-2">
+                    <button 
+                      onClick={handleLogout} 
+                      className="w-full px-4 py-3 text-left hover:bg-red-50 dark:hover:bg-red-900/20 rounded-xl transition flex items-center gap-3 text-red-600 dark:text-red-400"
+                    >
+                      <FiLogOut />
+                      <span>Chiqish</span>
+                    </button>
                   </div>
-                  <FiChevronDown className="text-gray-400" />
-                </button>
-
-                {showProfileMenu && (
-                  <div className="absolute right-0 mt-2 w-64 bg-white dark:bg-[#1E293B] rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700 overflow-hidden z-50">
-                    <div className="p-4 bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900">
-                      <p className="font-bold">Administrator</p>
-                      <p className="text-sm text-gray-800">admin@mangaworld.uz</p>
-                    </div>
-                    <div className="p-2">
-                      <button 
-                        onClick={() => setDarkMode(!darkMode)} 
-                        className="w-full px-4 py-3 text-left hover:bg-gray-100 dark:hover:bg-gray-700 rounded-xl transition flex items-center gap-3"
-                      >
-                        {darkMode ? <FiSun className="text-[#FFD700]" /> : <FiMoon />}
-                        <span>{darkMode ? 'Light Mode' : 'Dark Mode'}</span>
-                      </button>
-                      <button 
-                        onClick={handleLogout} 
-                        className="w-full px-4 py-3 text-left hover:bg-red-50 dark:hover:bg-red-900/20 rounded-xl transition flex items-center gap-3 text-red-600"
-                      >
-                        <FiLogOut />
-                        <span>Chiqish</span>
-                      </button>
-                    </div>
-                  </div>
-                )}
-              </div>
+                </div>
+              )}
             </div>
           </div>
-        </header>
-
-        {/* Sidebar and Main Content */}
-        <div className="flex">
-          <aside className={`${sidebarOpen ? 'w-72' : 'w-24'} bg-white/80 dark:bg-[#1E293B]/80 backdrop-blur-xl border-r border-gray-200 dark:border-gray-700 min-h-screen transition-all duration-300 sticky top-20`}>
-            <nav className="p-4 space-y-2">
-              <button 
-                onClick={() => setActiveTab('dashboard')} 
-                className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl transition ${
-                  activeTab === 'dashboard' 
-                    ? 'bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 shadow-lg' 
-                    : 'text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
-                }`}
-              >
-                <FiGrid className={!sidebarOpen ? 'mx-auto text-xl' : 'text-xl'} />
-                {sidebarOpen && <span className="font-medium">Dashboard</span>}
-              </button>
-
-              <button 
-                onClick={() => setActiveTab('products')} 
-                className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl transition ${
-                  activeTab === 'products' 
-                    ? 'bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 shadow-lg' 
-                    : 'text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
-                }`}
-              >
-                <FiPackage className={!sidebarOpen ? 'mx-auto text-xl' : 'text-xl'} />
-                {sidebarOpen && <span className="font-medium">Mahsulotlar</span>}
-                {sidebarOpen && <span className="ml-auto px-2 py-1 bg-white/20 rounded-lg text-xs">{products.length}</span>}
-              </button>
-
-              <button 
-                onClick={() => setActiveTab('orders')} 
-                className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl transition ${
-                  activeTab === 'orders' 
-                    ? 'bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 shadow-lg' 
-                    : 'text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
-                }`}
-              >
-                <FiShoppingBag className={!sidebarOpen ? 'mx-auto text-xl' : 'text-xl'} />
-                {sidebarOpen && <span className="font-medium">Buyurtmalar</span>}
-                {sidebarOpen && stats.pendingOrders > 0 && (
-                  <span className="ml-auto px-2 py-1 bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 rounded-lg text-xs">{stats.pendingOrders}</span>
-                )}
-              </button>
-
-              <button 
-                onClick={() => setActiveTab('users')} 
-                className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl transition ${
-                  activeTab === 'users' 
-                    ? 'bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 shadow-lg' 
-                    : 'text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
-                }`}
-              >
-                <FiUsers className={!sidebarOpen ? 'mx-auto text-xl' : 'text-xl'} />
-                {sidebarOpen && <span className="font-medium">Foydalanuvchilar</span>}
-                {sidebarOpen && <span className="ml-auto px-2 py-1 bg-white/20 rounded-lg text-xs">{users.length}</span>}
-              </button>
-
-              <button 
-                onClick={() => setActiveTab('settings')} 
-                className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl transition ${
-                  activeTab === 'settings' 
-                    ? 'bg-gradient-to-r from-[#FFD700] to-emerald-500 text-gray-900 shadow-lg' 
-                    : 'text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
-                }`}
-              >
-                <FiSettings className={!sidebarOpen ? 'mx-auto text-xl' : 'text-xl'} />
-                {sidebarOpen && <span className="font-medium">Sozlamalar</span>}
-              </button>
-
-              <div className="pt-4 mt-4 border-t border-gray-200 dark:border-gray-700">
-                <Link 
-                  to="/" 
-                  className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition"
-                >
-                  <FiHome className={!sidebarOpen ? 'mx-auto text-xl' : 'text-xl'} />
-                  {sidebarOpen && <span className="font-medium">Saytga qaytish</span>}
-                </Link>
-              </div>
-            </nav>
-          </aside>
-
-          <main className="flex-1 p-8">
-            {activeTab === 'dashboard' && (
-              <DashboardTab
-                stats={stats}
-                products={products}
-                orders={orders}
-                dateRange={dateRange}
-                setDateRange={setDateRange}
-              />
-            )}
-            {activeTab === 'products' && (
-              <ProductsTab
-                products={products}
-                searchTerm={searchTerm}
-                setSearchTerm={setSearchTerm}
-                selectedCategory={selectedCategory}
-                setSelectedCategory={setSelectedCategory}
-                selectedStatus={selectedStatus}
-                setSelectedStatus={setSelectedStatus}
-                categories={categories}
-                onAddClick={() => setShowAddModal(true)}
-                onEditClick={(product) => { setEditingProduct(product); setShowEditModal(true); }}
-                onDeleteClick={handleDeleteProduct}
-              />
-            )}
-            {activeTab === 'orders' && (
-              <OrdersTab orders={orders} stats={stats} />
-            )}
-            {activeTab === 'users' && (
-              <UsersTab
-                users={users}
-                onViewUser={(user) => { setSelectedUser(user); setShowUserModal(true); }}
-                onToggleBan={toggleUserBan}
-                onDeleteUser={deleteUser}
-              />
-            )}
-            {activeTab === 'settings' && (
-              <SettingsTab
-                darkMode={darkMode}
-                setDarkMode={setDarkMode}
-                user={user}
-              />
-            )}
-          </main>
         </div>
+      </header>
+
+      <div className="flex">
+        {/* Sidebar */}
+        <aside className={`${sidebarOpen ? 'w-72' : 'w-24'} bg-white/80 dark:bg-[#1E293B]/80 backdrop-blur-xl border-r border-gray-200 dark:border-gray-700 min-h-screen transition-all duration-300 sticky top-20`}>
+          <nav className="p-4 space-y-2">
+            <NavButton 
+              active={activeTab === 'dashboard'} 
+              icon={<FiGrid />}
+              label="Dashboard"
+              onClick={() => setActiveTab('dashboard')}
+              sidebarOpen={sidebarOpen}
+              badge={stats.pendingOrders > 0 ? stats.pendingOrders : null}
+            />
+
+            <NavButton 
+              active={activeTab === 'products'} 
+              icon={<FiPackage />}
+              label="Mahsulotlar"
+              onClick={() => setActiveTab('products')}
+              sidebarOpen={sidebarOpen}
+              badge={products.length}
+            />
+
+            <NavButton 
+              active={activeTab === 'orders'} 
+              icon={<FiShoppingBag />}
+              label="Buyurtmalar"
+              onClick={() => setActiveTab('orders')}
+              sidebarOpen={sidebarOpen}
+              badge={stats.pendingOrders > 0 ? stats.pendingOrders : null}
+            />
+
+            <NavButton 
+              active={activeTab === 'users'} 
+              icon={<FiUsers />}
+              label="Foydalanuvchilar"
+              onClick={() => setActiveTab('users')}
+              sidebarOpen={sidebarOpen}
+              badge={users.length}
+            />
+
+            <NavButton 
+              active={activeTab === 'settings'} 
+              icon={<FiSettings />}
+              label="Sozlamalar"
+              onClick={() => setActiveTab('settings')}
+              sidebarOpen={sidebarOpen}
+            />
+
+            <div className="pt-4 mt-4 border-t border-gray-200 dark:border-gray-700">
+              <Link 
+                to="/" 
+                className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition"
+              >
+                <FiHome className={!sidebarOpen ? 'mx-auto text-xl' : 'text-xl'} />
+                {sidebarOpen && <span className="font-medium text-sm">Saytga qaytish</span>}
+              </Link>
+            </div>
+          </nav>
+        </aside>
+
+        {/* Main Content */}
+        <main className="flex-1 p-8">
+          {activeTab === 'dashboard' && (
+            <DashboardTab
+              stats={stats}
+              products={products}
+              orders={orders}
+              dateRange={dateRange}
+              setDateRange={setDateRange}
+            />
+          )}
+          {activeTab === 'products' && (
+            <ProductsTab
+              products={products}
+              searchTerm={searchTerm}
+              setSearchTerm={setSearchTerm}
+              selectedCategory={selectedCategory}
+              setSelectedCategory={setSelectedCategory}
+              selectedStatus={selectedStatus}
+              setSelectedStatus={setSelectedStatus}
+              categories={categories}
+              onAddClick={() => setShowAddModal(true)}
+              onEditClick={handleEditProduct}
+              onDeleteClick={handleDeleteProduct}
+            />
+          )}
+          {activeTab === 'orders' && (
+            <OrdersTab 
+              orders={orders} 
+              stats={stats}
+              onUpdateOrderStatus={handleUpdateOrderStatus}
+            />
+          )}
+          {activeTab === 'users' && (
+            <UsersTab
+              users={users}
+              searchTerm={usersSearchTerm}
+              setSearchTerm={setUsersSearchTerm}
+              onViewUser={handleViewUser}
+              onToggleBan={toggleUserBan}
+              onDeleteUser={deleteUser}
+            />
+          )}
+          {activeTab === 'settings' && (
+            <SettingsTab
+              darkMode={darkMode}
+              setDarkMode={setDarkMode}
+              user={user}
+            />
+          )}
+        </main>
       </div>
 
       {/* Modals */}
@@ -635,7 +567,7 @@ export default function AdminPanel() {
         onClose={() => setShowEditModal(false)}
         editingProduct={editingProduct}
         setEditingProduct={setEditingProduct}
-        onUpdateProduct={updateProduct}
+        onUpdateProduct={handleUpdateProduct}
       />
       <UserDetailsModal
         show={showUserModal}
@@ -643,5 +575,35 @@ export default function AdminPanel() {
         user={selectedUser}
       />
     </div>
+  );
+}
+
+// Navigation Button Component
+function NavButton({ active, icon, label, onClick, sidebarOpen, badge }) {
+  return (
+    <button 
+      onClick={onClick}
+      className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl transition ${
+        active 
+          ? 'bg-gradient-to-r from-yellow-500 to-emerald-500 text-gray-900 shadow-lg' 
+          : 'text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
+      }`}
+    >
+      <span className={!sidebarOpen ? 'mx-auto text-xl' : 'text-xl'}>
+        {icon}
+      </span>
+      {sidebarOpen && (
+        <>
+          <span className="font-medium text-sm">{label}</span>
+          {badge && (
+            <span className={`ml-auto px-2 py-1 rounded-lg text-xs font-bold ${
+              active ? 'bg-white/20' : 'bg-yellow-500/20'
+            }`}>
+              {badge}
+            </span>
+          )}
+        </>
+      )}
+    </button>
   );
 }

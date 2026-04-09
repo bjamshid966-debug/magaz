@@ -17,6 +17,12 @@ export default function AddProductModal({
   const handleImageUpload = (e) => {
     const file = e.target.files[0];
     if (file) {
+      // Rasm hajmini tekshirish (5MB dan oshmasligi kerak)
+      if (file.size > 5 * 1024 * 1024) {
+        alert('Rasm hajmi 5MB dan oshmasligi kerak!');
+        return;
+      }
+      
       setUploading(true);
       const reader = new FileReader();
       reader.onloadend = () => {
@@ -24,20 +30,29 @@ export default function AddProductModal({
         setNewProduct({ ...newProduct, thumbnail: reader.result });
         setUploading(false);
       };
+      reader.onerror = () => {
+        alert('Rasm yuklashda xatolik yuz berdi');
+        setUploading(false);
+      };
       reader.readAsDataURL(file);
     }
+  };
+
+  const handleInputChange = (e) => {
+    const { name, value } = e.target;
+    setNewProduct(prev => ({ ...prev, [name]: value }));
   };
 
   return (
     <div className="fixed inset-0 bg-black/70 flex items-center justify-center z-50 p-4 backdrop-blur-sm">
       <div className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto">
-        <div className="absolute -inset-1 bg-linear-to-r from-purple-600 to-pink-600 rounded-3xl blur-xl opacity-30"></div>
+        <div className="absolute -inset-1 bg-gradient-to-r from-green-600 to-yellow-600 rounded-3xl blur-xl opacity-30"></div>
         <div className="relative bg-white dark:bg-slate-800 rounded-3xl shadow-2xl">
           
-          <div className="sticky top-0 bg-linear-to-r from-purple-600 to-pink-600 text-white p-6 rounded-t-3xl">
+          <div className="sticky top-0 bg-gradient-to-r from-green-600 to-yellow-600 text-white p-6 rounded-t-3xl z-10">
             <div className="flex justify-between items-center">
               <h2 className="text-2xl font-bold flex items-center gap-2">
-                <FiPlus /> Yangi manga qo'shish
+                <FiPlus /> Yangi maxsulot qo'shish
               </h2>
               <button onClick={onClose} className="p-2 hover:bg-white/20 rounded-xl transition">
                 <FiX className="text-2xl" />
@@ -50,11 +65,11 @@ export default function AddProductModal({
               
               <div className="md:col-span-1">
                 <label className="block font-bold text-slate-700 dark:text-slate-300 mb-4">
-                  Manga muqovasi
+                  Maxsulot muqovasi *
                 </label>
                 <div className="relative group">
-                  <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-2xl blur opacity-0 group-hover:opacity-30 transition"></div>
-                  <div className="relative border-4 border-dashed border-slate-300 dark:border-slate-600 rounded-2xl p-6 text-center hover:border-purple-500 transition-all">
+                  <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-2xl blur opacity-0 group-hover:opacity-30 transition"></div>
+                  <div className="relative border-4 border-dashed border-slate-300 dark:border-slate-600 rounded-2xl p-6 text-center hover:border-green-500 transition-all">
                     {imagePreview ? (
                       <div className="relative">
                         <img 
@@ -87,7 +102,7 @@ export default function AddProductModal({
                         />
                         <label
                           htmlFor="image-upload"
-                          className="inline-block px-6 py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl cursor-pointer hover:from-purple-700 hover:to-pink-700 font-bold transition transform hover:scale-105"
+                          className="inline-block px-6 py-3 bg-gradient-to-r from-green-600 to-yellow-600 text-white rounded-xl cursor-pointer hover:from-green-700 hover:to-yellow-700 font-bold transition transform hover:scale-105"
                         >
                           {uploading ? 'Yuklanmoqda...' : 'Rasm tanlash'}
                         </label>
@@ -100,13 +115,14 @@ export default function AddProductModal({
               <div className="md:col-span-2 space-y-6">
                 <div className="grid grid-cols-2 gap-4">
                   <div className="col-span-2">
-                    <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Manga nomi *</label>
+                    <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Maxsulot nomi *</label>
                     <div className="relative group">
-                      <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
+                      <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
                       <input
                         type="text"
+                        name="title"
                         value={newProduct.title}
-                        onChange={(e) => setNewProduct({ ...newProduct, title: e.target.value })}
+                        onChange={handleInputChange}
                         className="relative w-full px-4 py-3 border-2 border-slate-200 dark:border-slate-700 rounded-xl focus:border-purple-600 focus:outline-none dark:bg-slate-700 dark:text-white"
                         placeholder="Masalan: Naruto"
                         required
@@ -117,12 +133,13 @@ export default function AddProductModal({
                   <div>
                     <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Narxi ($) *</label>
                     <div className="relative group">
-                      <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
+                      <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
                       <input
                         type="number"
                         step="0.01"
+                        name="price"
                         value={newProduct.price}
-                        onChange={(e) => setNewProduct({ ...newProduct, price: e.target.value })}
+                        onChange={handleInputChange}
                         className="relative w-full px-4 py-3 border-2 border-slate-200 dark:border-slate-700 rounded-xl focus:border-purple-600 focus:outline-none dark:bg-slate-700 dark:text-white"
                         placeholder="9.99"
                         required
@@ -133,13 +150,14 @@ export default function AddProductModal({
                   <div>
                     <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Chegirma (%)</label>
                     <div className="relative group">
-                      <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
+                      <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
                       <input
                         type="number"
                         min="0"
                         max="100"
+                        name="discountPercentage"
                         value={newProduct.discountPercentage}
-                        onChange={(e) => setNewProduct({ ...newProduct, discountPercentage: e.target.value })}
+                        onChange={handleInputChange}
                         className="relative w-full px-4 py-3 border-2 border-slate-200 dark:border-slate-700 rounded-xl focus:border-purple-600 focus:outline-none dark:bg-slate-700 dark:text-white"
                         placeholder="0"
                       />
@@ -149,10 +167,11 @@ export default function AddProductModal({
                   <div>
                     <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Kategoriya *</label>
                     <div className="relative group">
-                      <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
+                      <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
                       <select
+                        name="category"
                         value={newProduct.category}
-                        onChange={(e) => setNewProduct({ ...newProduct, category: e.target.value })}
+                        onChange={handleInputChange}
                         className="relative w-full px-4 py-3 border-2 border-slate-200 dark:border-slate-700 rounded-xl focus:border-purple-600 focus:outline-none dark:bg-slate-700 dark:text-white"
                         required
                       >
@@ -171,11 +190,12 @@ export default function AddProductModal({
                   <div>
                     <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Muallif</label>
                     <div className="relative group">
-                      <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
+                      <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
                       <input
                         type="text"
+                        name="author"
                         value={newProduct.author}
-                        onChange={(e) => setNewProduct({ ...newProduct, author: e.target.value })}
+                        onChange={handleInputChange}
                         className="relative w-full px-4 py-3 border-2 border-slate-200 dark:border-slate-700 rounded-xl focus:border-purple-600 focus:outline-none dark:bg-slate-700 dark:text-white"
                         placeholder="Masashi Kishimoto"
                       />
@@ -185,11 +205,12 @@ export default function AddProductModal({
                   <div>
                     <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Chapterlar</label>
                     <div className="relative group">
-                      <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
+                      <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
                       <input
                         type="number"
+                        name="chapters"
                         value={newProduct.chapters}
-                        onChange={(e) => setNewProduct({ ...newProduct, chapters: e.target.value })}
+                        onChange={handleInputChange}
                         className="relative w-full px-4 py-3 border-2 border-slate-200 dark:border-slate-700 rounded-xl focus:border-purple-600 focus:outline-none dark:bg-slate-700 dark:text-white"
                       />
                     </div>
@@ -199,10 +220,11 @@ export default function AddProductModal({
                 <div>
                   <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Status</label>
                   <div className="relative group">
-                    <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
+                    <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
                     <select
+                      name="status"
                       value={newProduct.status}
-                      onChange={(e) => setNewProduct({ ...newProduct, status: e.target.value })}
+                      onChange={handleInputChange}
                       className="relative w-full px-4 py-3 border-2 border-slate-200 dark:border-slate-700 rounded-xl focus:border-purple-600 focus:outline-none dark:bg-slate-700 dark:text-white"
                     >
                       <option value="ongoing">Davom etmoqda</option>
@@ -217,13 +239,14 @@ export default function AddProductModal({
             <div>
               <label className="block font-bold text-slate-700 dark:text-slate-300 mb-2">Tavsif *</label>
               <div className="relative group">
-                <div className="absolute -inset-0.5 bg-linear-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-green-600 to-yellow-600 rounded-xl blur opacity-0 group-focus-within:opacity-30 transition"></div>
                 <textarea
+                  name="description"
                   value={newProduct.description}
-                  onChange={(e) => setNewProduct({ ...newProduct, description: e.target.value })}
+                  onChange={handleInputChange}
                   rows="5"
                   className="relative w-full px-4 py-3 border-2 border-slate-200 dark:border-slate-700 rounded-xl focus:border-purple-600 focus:outline-none dark:bg-slate-700 dark:text-white"
-                  placeholder="Manga haqida to'liq ma'lumot..."
+                  placeholder="Maxsulotlar haqida to'liq ma'lumot..."
                   required
                 />
               </div>
@@ -232,7 +255,12 @@ export default function AddProductModal({
             <div className="flex gap-4 pt-4">
               <button
                 type="submit"
-                className="flex-1 py-4 bg-linear-to-r from-green-500 to-green-600 text-white rounded-xl font-bold hover:from-green-600 hover:to-green-700 transition transform hover:scale-105 flex items-center justify-center gap-2 shadow-lg"
+                disabled={!newProduct.thumbnail || !newProduct.title || !newProduct.price || !newProduct.category || !newProduct.description}
+                className={`flex-1 py-4 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-xl font-bold hover:from-green-600 hover:to-green-700 transition transform hover:scale-105 flex items-center justify-center gap-2 shadow-lg ${
+                  (!newProduct.thumbnail || !newProduct.title || !newProduct.price || !newProduct.category || !newProduct.description) 
+                    ? 'opacity-50 cursor-not-allowed hover:scale-100' 
+                    : ''
+                }`}
               >
                 <FiUpload />
                 Saqlash

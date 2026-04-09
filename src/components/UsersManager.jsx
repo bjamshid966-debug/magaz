@@ -18,15 +18,15 @@ export default function UsersManager() {
       role: 'user',
       joined: '2024-01-15',
       stats: {
-        mangaRead: 45,
+        productsRead: 45,
         comments: 23,
-        likes: 67,
+        likes: 67,  
         purchases: 12,
         cart: [
           { id: 101, title: 'Naruto', chapters: 45, thumbnail: 'https://cdn.dummyjson.com/product-images/1/thumbnail.jpg' },
           { id: 102, title: 'One Piece', chapters: 78, thumbnail: 'https://cdn.dummyjson.com/product-images/2/thumbnail.jpg' }
         ],
-        likedManga: [
+        likedProducts: [
           { id: 101, title: 'Naruto' },
           { id: 103, title: 'Attack on Titan' },
           { id: 105, title: 'Demon Slayer' }
@@ -48,12 +48,12 @@ export default function UsersManager() {
       role: 'moderator',
       joined: '2024-02-20',
       stats: {
-        mangaRead: 78,
+        productsRead: 78,
         comments: 56,
         likes: 134,
         purchases: 23,
         cart: [],
-        likedManga: [
+        likedProducts: [
           { id: 102, title: 'One Piece' },
           { id: 104, title: 'Jujutsu Kaisen' }
         ],
@@ -73,12 +73,12 @@ export default function UsersManager() {
       role: 'user',
       joined: '2024-01-10',
       stats: {
-        mangaRead: 12,
+        products: 12,
         comments: 3,
         likes: 5,
         purchases: 1,
         cart: [],
-        likedManga: [],
+        likedProducts: [],
         recentlyRead: []
       }
     },
@@ -92,7 +92,7 @@ export default function UsersManager() {
       role: 'admin',
       joined: '2023-12-01',
       stats: {
-        mangaRead: 156,
+        products: 156,
         comments: 234,
         likes: 345,
         purchases: 56,
@@ -100,7 +100,7 @@ export default function UsersManager() {
           { id: 106, title: 'Jujutsu Kaisen', chapters: 23, thumbnail: 'https://cdn.dummyjson.com/product-images/6/thumbnail.jpg' },
           { id: 107, title: 'Chainsaw Man', chapters: 34, thumbnail: 'https://cdn.dummyjson.com/product-images/7/thumbnail.jpg' }
         ],
-        likedManga: [
+        likedProducts: [
           { id: 101, title: 'Naruto' },
           { id: 102, title: 'One Piece' },
           { id: 103, title: 'Attack on Titan' },
@@ -124,12 +124,12 @@ export default function UsersManager() {
       role: 'translator',
       joined: '2024-03-05',
       stats: {
-        mangaRead: 23,
+        productsRead: 23,
         comments: 12,
         likes: 34,
         purchases: 5,
         cart: [],
-        likedManga: [
+        likedProducts: [
           { id: 101, title: 'Naruto' },
           { id: 105, title: 'Demon Slayer' }
         ],
@@ -221,7 +221,7 @@ export default function UsersManager() {
   const totalUsers = users.length;
   const onlineUsers = users.filter(u => u.status === 'online').length;
   const bannedUsers = users.filter(u => u.status === 'banned').length;
-  const totalReads = users.reduce((acc, u) => acc + u.stats.mangaRead, 0);
+  const totalReads = users.reduce((acc, u) => acc + u.stats.productsRead, 0);
 
   return (
     <div className="space-y-6">
@@ -272,7 +272,7 @@ export default function UsersManager() {
         <div className="bg-white rounded-xl p-5 shadow-lg border-l-4 border-purple-500">
           <div className="flex justify-between items-center">
             <div>
-              <p className="text-sm text-gray-500">O'qilgan mangalar</p>
+              <p className="text-sm text-gray-500">ko'rilgan maxsulotlar</p>
               <p className="text-2xl font-bold text-purple-600">{totalReads}</p>
             </div>
             <FiBook className="text-3xl text-purple-500 opacity-50" />
@@ -359,9 +359,9 @@ export default function UsersManager() {
 
                   <td className="px-6 py-4">
                     <div className="flex items-center gap-3">
-                      <div className="flex items-center gap-1 text-sm" title="O'qilgan mangalar">
+                      <div className="flex items-center gap-1 text-sm" title="O'qilgan maxsulotlar">
                         <FiBook className="text-indigo-500" />
-                        <span>{user.stats.mangaRead}</span>
+                        <span>{user.stats.productsRead}</span>
                       </div>
                       <div className="flex items-center gap-1 text-sm" title="Sharhlar">
                         <FiMessageSquare className="text-green-500" />
@@ -480,11 +480,6 @@ export default function UsersManager() {
               </div>
 
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div className="bg-blue-50 p-4 rounded-xl">
-                  <FiBook className="text-blue-600 text-xl mb-2" />
-                  <p className="text-2xl font-bold text-blue-600">{selectedUser.stats.mangaRead}</p>
-                  <p className="text-sm text-gray-600">O'qilgan</p>
-                </div>
                 <div className="bg-green-50 p-4 rounded-xl">
                   <FiMessageSquare className="text-green-600 text-xl mb-2" />
                   <p className="text-2xl font-bold text-green-600">{selectedUser.stats.comments}</p>
@@ -505,7 +500,7 @@ export default function UsersManager() {
               <div>
                 <h3 className="text-lg font-semibold text-gray-800 mb-3 flex items-center gap-2">
                   <FiShoppingCart className="text-indigo-600" />
-                  Savatdagi mangalar ({selectedUser.stats.cart.length})
+                  Savatdagi maxsulotlar ({selectedUser.stats.cart.length})
                 </h3>
                 {selectedUser.stats.cart.length === 0 ? (
                   <p className="text-gray-500 text-center py-4 bg-gray-50 rounded-xl">Savat bo'sh</p>
@@ -531,12 +526,12 @@ export default function UsersManager() {
               <div>
                 <h3 className="text-lg font-semibold text-gray-800 mb-3 flex items-center gap-2">
                   <FiHeart className="text-red-500" />
-                  Yoqtirgan mangalar ({selectedUser.stats.likedManga.length})
+                  Yoqtirgan maxsulotlar ({selectedUser.stats.liked.length})
                 </h3>
                 <div className="flex flex-wrap gap-2">
-                  {selectedUser.stats.likedManga.map(manga => (
-                    <span key={manga.id} className="px-3 py-1 bg-red-50 text-red-700 rounded-lg text-sm">
-                      {manga.title}
+                  {selectedUser.stats.liked.map(product => (
+                    <span key={product.id} className="px-3 py-1 bg-red-50 text-red-700 rounded-lg text-sm">
+                      {product.title}
                     </span>
                   ))}
                 </div>

@@ -16,7 +16,7 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2">
               <li><Link to="/about" className="text-slate-400 text-xs hover:text-white">{t('about')}</Link></li>
-              <li><Link to="/blog" className="text-slate-400 text-xs hover:text-white">{t('blog')}</Link></li>
+              <li><Link to=   "/blog" className="text-slate-400 text-xs hover:text-white">{t('blog')}</Link></li>
               <li><Link to="/partners" className="text-slate-400 text-xs hover:text-white">{t('partners')}</Link></li>
             </ul>
           </div>
@@ -54,7 +54,7 @@ export default function Footer() {
             <ul className="space-y-2">
               <li className="text-slate-400 text-xs">{t('address')}</li>
               <li className="text-slate-400 text-xs">+998 90 123 45 67</li>
-              <li className="text-slate-400 text-xs">info@manga.uz</li>
+              <li className="text-slate-400 text-xs">info@salom.uz</li>
             </ul>
           </div>
         </div>
